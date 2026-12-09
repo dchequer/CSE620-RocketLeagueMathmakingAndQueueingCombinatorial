@@ -1,0 +1,560 @@
+mode,team_size,player_uid,name,source,region,tier,division,rank_name,mmr,goals_per_game,assists_per_game,saves_per_game,shots_per_game,score_per_game,pct_offensive_third,pct_defensive_third,games_observed,playstyle
+1v1,1,epic:0b2ebae61610469eab1f997fc4b2dba6,eclpze,public,OCE,15.0,2.0,Diamond III Division 2,1115.0,8.0,0.0,3.0,9.0,1471.0,23.631207,48.286053,1,Striker
+1v1,1,epic:0c28667a5ff0467b99dce6b44ccf3357,j u gg e r,public,EU,17.0,3.0,Champion II Division 3,1375.0,7.0,0.0,3.0,13.0,1380.0,22.354124,43.347847,1,Striker
+1v1,1,epic:0f0b9b3b505f46819875d2c5f525cb11,alex el crack 37,user_upload,USE,15.0,3.0,Diamond III Division 3,1135.0,7.0,0.0,3.0,12.0,1330.0,25.958525,40.613262,1,Striker
+1v1,1,epic:18bddd8cc70d44acb372f9d18038fcc5,golenyss,public,EU,10.0,2.0,Platinum I Division 2,715.0,5.0,0.0,0.0,7.0,807.0,30.942898,38.076633,1,Striker
+1v1,1,epic:254e602cd6a94ff4960bd055e3a46343,C6.Emports,user_upload,USE,15.0,4.0,Diamond III Division 4,1155.0,8.0,0.0,2.0,12.0,1435.0,26.784039,39.374622,1,Striker
+1v1,1,epic:2771e7085a1d40ada4e57484b615fad5,guyyfieri69420,public,USW,8.0,3.0,Gold II Division 3,596.0,0.0,0.0,1.0,2.0,190.0,32.549946,39.643856,1,Playmaker
+1v1,1,epic:2bebcce2a94643fdb374f9edab670ade,os93.,public,EU,17.0,4.0,Champion II Division 4,1405.0,10.0,0.0,4.0,15.0,1822.0,22.133886,41.912663,1,Striker
+1v1,1,epic:31b3933de58341bf8f1b08c4db689f5d,invincible,public,EU,18.0,1.0,Champion III Division 1,1435.0,5.0,0.0,3.0,11.0,1072.0,20.806839,43.219017,1,Striker
+1v1,1,epic:387cfa2fbe9d4d20a3a2bd8eb6f0050b,merky22,public,OCE,4.0,3.0,Gold III Division 3,462.0,2.6666666666666665,0.0,1.0,6.0,587.6666666666666,39.844135333333334,33.639952666666666,3,Striker
+1v1,1,epic:412d876ed7ce4175b89eefe14563f4c7,***********,public,USW,14.0,2.0,Diamond II Division 2,1035.0,7.0,0.0,4.0,10.0,1404.0,18.507557,47.73272,1,Striker
+1v1,1,epic:4e1e4cbcd8354aa88f32f0e1f550fa59,GumbyDurtbag,public,USW,8.0,3.0,Gold II Division 3,596.0,6.0,0.0,4.0,10.0,1370.0,25.21112,47.20191,1,Striker
+1v1,1,epic:5018037cd4b24568a074c105a77e595a,Led.,public,EU,18.0,1.0,Champion III Division 1,1435.0,4.0,0.0,4.0,7.0,1056.0,26.835289,44.861732,1,Striker
+1v1,1,epic:5243cdfa229a4b7c8f4d49eabe8aa774,kirby s2,public,EU,17.0,2.0,Champion II Division 2,1345.0,3.0,0.0,6.0,11.0,989.0,24.192823,43.19808,1,Striker
+1v1,1,epic:56d4c8faba38445791df8c03cb23a574,NP_DINOSSSSS,user_upload,USE,15.0,1.0,Diamond III Division 1,1095.0,2.0,0.0,1.0,2.0,326.0,27.368223,42.377213,1,Striker
+1v1,1,epic:578e9c1df72d40908b307c3ac0b5f8a3,tabbie.,user_upload,USE,16.0,1.0,Champion I Division 1,1195.0,7.0,0.0,3.0,9.0,1251.0,16.38713,52.74828,1,Striker
+1v1,1,epic:5fcf6337926545e38d8b0585a546e7c3,Legvcy.,user_upload,USE,15.0,3.0,Diamond III Division 3,1135.0,4.0,0.0,5.0,9.0,1201.0,14.929134,53.603153,1,Striker
+1v1,1,epic:68bc87c31da8428cb97e1f5a288568a4,Richt0fen.,public,EU,17.0,3.0,Champion II Division 3,1375.0,7.0,0.0,2.0,13.0,1216.0,26.499374,43.272564,1,Striker
+1v1,1,epic:6a1de72b00bc49aea3697905c133507b,Majtek_420,public,EU,8.0,1.0,Gold II Division 1,560.0,7.0,0.0,4.0,9.0,1382.0,23.033354,42.336735,1,Striker
+1v1,1,epic:6b2b0b0d94c5402cb5599e2dd73af96d,flakesrl228356,public,EU,17.0,3.0,Champion II Division 3,1375.0,6.0,0.0,6.0,10.0,1399.0,20.606226,46.094547,1,Striker
+1v1,1,epic:726c93646f054e5d9b8bd7c2849cb685,eyn,user_upload,USC,15.0,2.0,Diamond III Division 2,1115.0,5.0,0.0,5.0,12.0,1191.0,27.376192,46.08206,1,Striker
+1v1,1,epic:73599b8255e94e9998581cb90143b645,Cab40,public,USE,14.0,3.0,Diamond II Division 3,1055.0,1.0,0.0,2.0,6.0,436.0,21.50685,44.106613,1,Striker
+1v1,1,epic:76f2bc9af2ea4bcfaec7d0602b181726,Thismymainacct,user_upload,USE,15.0,3.0,Diamond III Division 3,1135.0,8.0,0.0,2.0,10.0,1431.0,19.565779,47.653343,1,Striker
+1v1,1,epic:7d13f399a6f643a18c38a8d7cb9c0afe,OctopusFart,user_upload,USC,15.0,3.0,Diamond III Division 3,1135.0,2.0,0.0,0.0,4.0,358.0,30.473015,39.352837,1,Striker
+1v1,1,epic:850d0c20dd64459f8fdd4f7932640579,lalune3691215,public,EU,5.0,3.0,Silver II Division 3,416.0,5.0,0.0,0.0,9.0,841.0,34.105476,35.331158,1,Striker
+1v1,1,epic:880b288251e64e8e802e684152e6bae6,BLK DEKU,public,EU,17.0,4.0,Champion II Division 4,1405.0,12.0,0.0,0.0,13.0,1662.0,32.407974,33.389572,1,Striker
+1v1,1,epic:888b6811df524460bb646ec323c8ec20,**********,public,EU,18.0,2.0,Champion III Division 2,1465.0,5.0,0.0,4.0,11.0,1176.0,21.863028,46.736202,1,Striker
+1v1,1,epic:8d5a3f5505204816a8e798af2e788569,Zatroxz,public,USW,14.0,2.0,Diamond II Division 2,1035.0,8.0,0.0,0.0,13.0,1306.0,19.937443,47.57533,1,Striker
+1v1,1,epic:8d9501810cc24f93ab7c67b89827e90c,Lagwise_Gamgee,public,USW,14.0,3.0,Diamond II Division 3,1055.0,2.0,0.0,1.0,3.0,607.0,16.899914,53.511654,1,Striker
+1v1,1,epic:91872ccd554246daa98ce0df2e7971e7,SH4D0Wcadet,user_upload,USE,15.0,4.0,Diamond III Division 4,1155.0,3.0,0.0,4.0,7.0,766.0,31.600208,36.114525,1,Striker
+1v1,1,epic:a2a349620cda4c5e92f79d1a5ba1cf5c,Mhyner49er,public,USW,14.0,4.0,Diamond II Division 4,1075.0,7.0,0.0,3.0,8.0,1294.0,14.551469,53.380157,1,Striker
+1v1,1,epic:a56091474fa3469f992919dc13f55d50,swiftyiwnl,public,EU,17.0,3.0,Champion II Division 3,1375.0,1.0,0.0,3.0,4.0,515.0,16.350292,53.335384,1,Striker
+1v1,1,epic:ab0cddb9998c4b579b2c91d0510cbfb9,Origami Box,public,USC,8.0,2.0,Gold II Division 2,578.0,1.0,0.0,1.0,2.0,220.0,27.964088,38.71138,1,Striker
+1v1,1,epic:ac8a14a9e5d54191905459542c9e6a7e,ElWerito8,user_upload,USC,15.0,3.0,Diamond III Division 3,1135.0,7.0,0.0,3.0,10.0,1298.0,17.524916,51.791645,1,Striker
+1v1,1,epic:af1bbe928fec46f886c1ab0448b5beba,scxttJ,public,EU,17.0,3.0,Champion II Division 3,1375.0,8.0,0.0,4.0,12.0,1541.0,26.83063,42.473953,1,Striker
+1v1,1,epic:afbe31e5f071424ea85a5e13a8a9886e,Hyrux.,user_upload,USE,15.0,3.0,Diamond III Division 3,1135.0,4.0,0.0,1.0,7.0,819.0,33.001305,37.71614,1,Striker
+1v1,1,epic:b393a4a9eb454f64933273e3ba8d6252,v3wow,user_upload,USC,15.0,4.0,Diamond III Division 4,1155.0,8.0,0.0,2.0,10.0,1256.0,27.062923,40.1394,1,Striker
+1v1,1,epic:bc49df546e1a46958ebae332ad46dfe8,I THORNO I,public,EU,10.0,3.0,Platinum I Division 3,795.0,1.6666666666666667,0.0,1.3333333333333333,5.0,524.3333333333334,24.290865,44.89386866666666,3,Striker
+1v1,1,epic:be7eea8502914484a82546db0ab40236,VvisionnsS,public,USE,14.0,3.0,Diamond II Division 3,1055.0,3.0,0.0,3.0,8.0,833.0,35.209236,34.928196,1,Striker
+1v1,1,epic:c2c1ab1019ce450abb6d556c45215dec,Maks19211,public,USE,4.0,3.0,Silver I Division 3,356.0,0.0,0.0,1.0,1.0,263.0,23.869871,59.550705,1,Anchor
+1v1,1,epic:c3902ef1a2fd457aaa5eaddf8ee34384,1ynchy.,public,EU,17.0,4.0,Champion II Division 4,1405.0,8.0,0.0,0.0,14.0,1228.0,33.796284,38.38271,1,Striker
+1v1,1,epic:c79444fe196b4c60aaad01e6d6f784f7,BL4Z3GAMING2019,public,EU,10.0,3.0,Platinum I Division 3,735.0,5.0,0.0,3.0,7.0,990.0,21.757433,50.61816,1,Striker
+1v1,1,epic:ca37657503b046ddb45abfb11c5d647c,XanderBrendon,public,USW,8.0,2.0,Gold II Division 2,598.0,4.333333333333333,0.0,0.6666666666666666,6.333333333333333,752.0,36.248673333333336,33.844806,3,Striker
+1v1,1,epic:cf6654d110a3439b969ed47db11daad5,Arxh13,public,USW,15.0,1.0,Diamond I Division 3,1072.6,5.117647058823529,0.0,3.2941176470588234,8.058823529411764,1095.5882352941176,23.89952082352941,44.702224529411765,17,Striker
+1v1,1,epic:d592f2034bd046b48054d17defaa6c03,Ravenous_RL,user_upload,USE,15.0,4.0,Diamond III Division 4,1155.0,8.0,0.0,4.0,8.0,1449.0,16.729227,48.67331,1,Striker
+1v1,1,epic:d86d9efe494b486f83af201b1fc53a88,Smorz000,public,EU,17.0,3.0,Champion II Division 3,1375.0,0.0,0.0,3.0,5.0,372.0,18.468431,52.90799,1,Anchor
+1v1,1,epic:da01920dca4244c5945af8fff3dd9eb5,Houffy-,public,USE,6.0,1.0,Silver III Division 1,440.0,6.0,0.0,1.0,8.0,969.0,26.449278,39.043068,1,Striker
+1v1,1,epic:db5c4641329f4f0b842064902b3fbd75,TomBirdie,user_upload,USC,15.0,3.0,Diamond III Division 3,1135.0,7.0,0.0,6.0,10.0,1513.0,19.910204,45.955143,1,Striker
+1v1,1,epic:dd16b35beaf043599d4f26366a2816fc,Adriaq-,user_upload,USE,15.0,3.0,Diamond III Division 3,1135.0,7.0,0.0,4.0,7.0,1386.0,17.953274,47.893566,1,Striker
+1v1,1,epic:e387ee937e0e4ca29e7025094f28dc6e,Banjo-Threeie64,public,USE,15.0,2.0,Diamond III Division 2,1115.0,4.0,0.0,1.0,11.0,841.0,21.963167,40.56591,1,Striker
+1v1,1,epic:e47c4a7ff2d94b10b579a8af926b7bb0,just a cat._.,public,EU,17.0,2.0,Champion II Division 2,1345.0,4.0,0.0,1.0,7.0,832.0,20.144331,48.776154,1,Striker
+1v1,1,epic:e581e835fb7e495aa880e322ff04525a,Yannik_Ohle,public,EU,17.0,3.0,Champion II Division 3,1375.0,7.0,0.0,8.0,10.0,1697.0,14.656064,56.63511,1,Striker
+1v1,1,epic:e9ec764fc1f64b46913ebda6f2a3ca33,Phantasm_u,public,EU,17.0,3.0,Champion II Division 3,1375.0,7.0,0.0,2.0,9.0,1369.0,19.259491,49.550594,1,Striker
+1v1,1,epic:eb80083949c4468288128df6fafe107e,maumau-mau,public,EU,8.0,1.0,Gold II Division 1,560.0,5.0,0.0,2.0,8.0,955.0,22.555439,48.45711,1,Striker
+1v1,1,epic:ee23cf9740254dbdabc02c27a8954b43,Vyper Z Fox,public,USW,13.0,3.0,Diamond I Division 3,975.0,6.0,0.0,2.0,11.0,1146.0,25.575558,47.267204,1,Striker
+1v1,1,epic:f6506b39885d4bfa9cfe3854a65acbab,realkemuri,public,USW,14.0,3.0,Diamond II Division 3,1055.0,3.0,0.0,1.0,5.0,558.0,23.481108,39.84564,1,Striker
+1v1,1,epic:f8acacb93339498cb43cf729f958039b,SHDW Mali,public,USW,8.0,2.0,Gold II Division 2,578.0,4.0,0.0,3.0,6.0,934.0,29.247883,44.334972,1,Striker
+1v1,1,epic:fb2906ce8d2d4acd8267c48536ee2925,Lumarry_,public,EU,17.0,3.0,Champion II Division 3,1375.0,6.0,0.0,3.0,10.0,1283.0,29.762423,40.298367,1,Striker
+1v1,1,epic:fc1b179c4e9f4451b4edb79528151d12,23tokyo_,user_upload,USC,15.0,4.0,Diamond III Division 4,1155.0,9.0,0.0,3.0,11.0,1513.0,12.044041,59.24151,1,Striker
+1v1,1,ps4:AugustFlame8,AugustFlame8,public,USC,6.0,1.0,Silver III Division 1,440.0,0.0,0.0,1.0,0.0,202.0,25.584902,40.20289,1,Playmaker
+1v1,1,ps4:Automatic_469,Automatic_469,public,USE,6.0,2.0,Silver III Division 2,458.0,6.0,0.0,4.0,7.0,1409.0,20.86217,57.486313,1,Striker
+1v1,1,ps4:DaddySirHill,DaddySirHill,public,USE,6.0,2.0,Silver III Division 2,458.0,5.0,0.0,1.0,7.0,863.0,27.729805,40.703476,1,Striker
+1v1,1,ps4:DeathDay0519,DeathDay0519,public,USC,4.0,4.0,Silver I Division 4,374.0,0.0,0.0,1.0,0.0,201.0,27.53444,36.30025,1,Playmaker
+1v1,1,ps4:Divercity_0980,Divercity_0980,public,USC,5.0,3.0,Silver II Division 3,416.0,5.0,0.0,2.0,5.0,990.0,20.941612,49.619785,1,Striker
+1v1,1,ps4:Drowned_Angelz,Drowned_Angelz,public,USW,8.0,2.0,Gold II Division 2,578.0,7.0,0.0,1.0,13.0,1237.0,27.308859,39.823948,1,Striker
+1v1,1,ps4:PredatorR80,PredatorR80,public,EU,17.0,4.0,Champion II Division 4,1405.0,5.0,0.0,4.0,10.0,1128.0,18.662218,47.262314,1,Striker
+1v1,1,ps4:Pulse_khalifa-_-,Pulse_khalifa-_-,public,EU,17.0,3.0,Champion II Division 3,1375.0,5.0,0.0,2.0,10.0,1123.0,23.063038,49.599648,1,Striker
+1v1,1,ps4:TheRealMed,TheRealMed,public,USE,13.0,4.0,Diamond I Division 4,995.0,8.0,0.0,0.0,9.0,1116.0,25.75984,41.223576,1,Striker
+1v1,1,ps4:Youtube_Nayty_,Youtube_Nayty_,public,EU,18.0,2.0,Champion III Division 2,1465.0,11.0,0.0,6.0,15.0,1965.0,21.319492,47.6214,1,Striker
+1v1,1,ps4:bombril2002,bombril2002,public,USC,5.0,3.0,Silver II Division 3,416.0,1.0,0.0,1.0,2.0,298.0,23.879917,41.184265,1,Striker
+1v1,1,ps4:carpathia85,carpathia85,public,OCE,4.0,3.0,Silver I Division 3,356.0,2.0,0.0,0.0,2.0,292.0,13.060328,53.29912,1,Striker
+1v1,1,ps4:faze_markjgno10,faze_markjgno10,public,USE,4.0,4.0,Silver I Division 4,374.0,5.0,0.0,5.0,7.0,1173.0,25.668648,47.47895,1,Striker
+1v1,1,ps4:fitted_redwing1,fitted_redwing1,public,USC,5.0,3.0,Silver II Division 3,416.0,1.0,0.0,2.0,2.0,368.0,15.578402,53.566425,1,Striker
+1v1,1,ps4:gatosiete_,gatosiete_,public,EU,18.0,2.0,Champion III Division 2,1465.0,9.0,0.0,5.0,18.0,1875.0,28.729385,40.501743,1,Striker
+1v1,1,ps4:gingy1000000,gingy1000000,user_upload,USE,16.0,1.0,Champion I Division 1,1195.0,9.0,0.0,2.0,11.0,1490.0,20.373198,43.73288,1,Striker
+1v1,1,ps4:mumphries,mumphries,public,USW,14.0,2.0,Diamond II Division 2,1035.0,2.0,0.0,2.0,9.0,641.0,29.510197,38.492302,1,Striker
+1v1,1,ps4:rad_99head,rad_99head,public,OCE,4.0,4.0,Silver I Division 4,374.0,6.0,0.0,4.0,8.0,1193.0,24.155085,47.6411,1,Striker
+1v1,1,ps4:rxq2p,rxq2p,public,EU,17.0,2.0,Champion II Division 2,1345.0,3.0,0.0,2.0,9.0,788.0,27.085573,40.718483,1,Striker
+1v1,1,ps4:zachborg199801,zachborg199801,public,EU,9.0,4.0,Gold III Division 4,674.0,1.0,0.0,0.0,4.0,368.0,32.89864,36.103035,1,Striker
+1v1,1,ps4:zennxtup27,zennxtup27,public,USW,15.0,2.0,Diamond III Division 2,1115.0,6.0,0.0,3.0,7.0,1340.0,19.229523,45.191372,1,Striker
+1v1,1,steam:76561198000688010,XanderBrendon,public,USW,8.0,3.0,Gold II Division 2,578.9,5.142857142857143,0.0,1.2857142857142858,7.0,883.5714285714286,24.57453057142857,39.43066457142857,7,Striker
+1v1,1,steam:76561198004426939,Madre Superiora,public,EU,9.0,4.0,Gold III Division 4,674.0,7.0,0.0,3.0,10.0,1183.0,16.304632,52.663498,1,Striker
+1v1,1,steam:76561198027786166,0Untraced,public,USW,14.0,4.0,Diamond II Division 4,1075.0,4.0,0.0,4.0,9.0,1003.0,21.884956,43.887146,1,Striker
+1v1,1,steam:76561198040320423,duhhbzz,public,USC,5.0,3.0,Silver I Division 3,420.4,4.6,0.0,0.5333333333333333,7.0,822.1333333333333,26.57336086666667,42.67618433333334,15,Striker
+1v1,1,steam:76561198051094028,Joe,public,USW,15.0,1.0,Diamond III Division 1,1095.0,3.0,0.0,1.0,7.0,609.0,24.049871,51.640713,1,Striker
+1v1,1,steam:76561198067491095,Cap.,public,USW,14.0,3.0,Diamond II Division 3,1055.0,5.0,0.0,6.0,9.0,1218.0,25.271477,39.321945,1,Striker
+1v1,1,steam:76561198115803957,imacoww,public,USW,15.0,2.0,Diamond III Division 2,1115.0,0.0,0.0,1.0,0.0,272.0,24.268234,39.636036,1,Playmaker
+1v1,1,steam:76561198132955363,Moose,public,USE,14.0,2.5,Diamond II Division 2,1045.0,4.0,0.0,1.8,5.9,779.8,21.4413147,46.2833338,10,Striker
+1v1,1,steam:76561198156342064,KryDevea,public,USE,14.0,2.0,Diamond II Division 2,1035.0,2.0,0.0,2.0,4.0,551.0,22.512665,48.227108,1,Striker
+1v1,1,steam:76561198165062431,Sydney,public,EU,17.0,3.0,Champion II Division 3,1375.0,5.0,0.0,2.0,11.0,1066.0,27.942213,40.79102,1,Striker
+1v1,1,steam:76561198168959190,Abysed,public,USW,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,2.0,1.0,164.0,17.25742,63.00203,1,Anchor
+1v1,1,steam:76561198204978455,Chma,user_upload,USC,15.0,3.0,Diamond III Division 3,1135.0,8.0,0.0,5.0,12.0,1562.0,23.477465,44.87706,1,Striker
+1v1,1,steam:76561198232460324,Mugiwara,public,USW,14.0,3.0,Diamond II Division 3,1055.0,5.0,0.0,3.0,9.0,1050.0,19.631397,44.01444,1,Striker
+1v1,1,steam:76561198244934178,Xan!,public,EU,18.0,2.0,Champion III Division 2,1465.0,4.0,0.0,2.0,8.0,853.0,26.94588,42.68732,1,Striker
+1v1,1,steam:76561198271777501,wintrysphere,public,IND,12.0,3.0,Platinum III Division 3,895.0,7.0,0.0,1.0,9.0,1106.0,24.084995,40.4919,1,Striker
+1v1,1,steam:76561198282042410,Jesse,public,USE,14.5,2.5,Diamond III Division 2,1085.0,8.0,0.0,2.0,11.5,1402.0,28.395457999999998,40.665676500000004,2,Striker
+1v1,1,steam:76561198315401194,Jast,user_upload,USE,15.0,1.0,Diamond III Division 1,1095.0,3.0,0.0,3.0,6.0,766.0,18.950891,49.235332,1,Striker
+1v1,1,steam:76561198328889319,boombastic,public,USW,8.0,1.0,Gold II Division 1,560.0,6.0,0.0,1.0,8.0,1029.0,27.89939,38.94909,1,Striker
+1v1,1,steam:76561198343541356,neeshy,user_upload,USE,15.0,2.0,Diamond III Division 2,1115.0,1.0,0.0,1.0,3.0,289.0,15.5129595,49.856716,1,Striker
+1v1,1,steam:76561198364451783,Paul,user_upload,USE,15.0,4.0,Diamond III Division 4,1155.0,9.0,0.0,7.0,12.0,1903.0,25.379002,44.05261,1,Striker
+1v1,1,steam:76561198401720204,ARRACHEUR2SAAD,public,EU,17.0,3.0,Champion II Division 3,1375.0,2.0,0.0,2.0,8.0,660.0,24.53013,41.50529,1,Striker
+1v1,1,steam:76561198403159082,SyVv,public,EU,17.0,3.0,Champion III Division 1,1398.4,4.75,0.0,4.1875,9.25,1155.46875,23.20420665625,44.61477475,32,Striker
+1v1,1,steam:76561198411322086,vfl,public,EU,17.0,2.0,Champion II Division 2,1345.0,4.0,0.0,3.0,8.0,883.0,22.90835,50.101772,1,Striker
+1v1,1,steam:76561198418620170,[& KoAkuma,public,USW,13.0,4.0,Diamond I Division 4,995.0,4.0,0.0,2.0,9.0,941.0,22.837881,45.15959,1,Striker
+1v1,1,steam:76561198448491378,joe,public,EU,17.0,3.0,Champion II Division 3,1375.0,5.0,0.0,5.5,10.0,1361.0,26.415018,44.0403745,2,Striker
+1v1,1,steam:76561198451246486,NotHogue,user_upload,USE,15.0,3.0,Diamond III Division 3,1135.0,3.0,0.0,4.0,6.0,878.0,18.775965,50.92742,1,Striker
+1v1,1,steam:76561198780574867,your local goth girl,public,EU,18.0,2.0,Champion III Division 2,1465.0,6.0,0.0,2.0,13.0,1190.0,25.888655,46.78044,1,Striker
+1v1,1,steam:76561198849643624,Thippasandra Shiba Inu,public,IND,12.0,1.0,Platinum III Division 1,855.0,6.0,0.0,2.0,7.0,1004.0,17.840143,48.93256,1,Striker
+1v1,1,steam:76561198856197902,Taco.,user_upload,USE,15.0,3.0,Diamond III Division 4,1153.4,5.24,0.0,1.96,9.2,1005.56,25.23595356,41.956063199999996,25,Striker
+1v1,1,steam:76561198881978238,DaddyHanz,public,USW,14.0,2.0,Diamond II Division 2,1035.0,0.0,0.0,1.0,2.0,211.0,20.477222,45.344112,1,Anchor
+1v1,1,steam:76561198962362865,cameron,public,EU,18.0,1.0,Champion III Division 1,1435.0,5.0,0.0,5.0,10.0,1257.0,23.327932,40.832794,1,Striker
+1v1,1,steam:76561198991088047,Feel X,public,USW,15.0,3.0,Diamond III Division 3,1135.0,4.0,0.0,0.0,7.0,833.0,37.90423,34.06523,1,Striker
+1v1,1,steam:76561199025089294,Darius Daequan Jerome Jackson,public,USW,14.0,3.0,Diamond II Division 3,1055.0,1.0,0.0,2.0,9.0,472.0,23.488585,39.381836,1,Striker
+1v1,1,steam:76561199074422870,mi1ann,user_upload,USE,16.0,1.0,Champion I Division 1,1195.0,6.0,0.0,4.0,8.0,1260.0,18.215883,45.75204,1,Striker
+1v1,1,steam:76561199080959376,karmadoz,public,EU,17.0,2.0,Champion II Division 2,1345.0,2.0,0.0,0.0,7.0,400.0,24.39153,42.315636,1,Striker
+1v1,1,steam:76561199086863887,Mystik,user_upload,USE,16.0,2.0,Champion I Division 2,1225.0,5.0,0.0,4.0,6.0,1073.0,27.230673,44.851013,1,Striker
+1v1,1,steam:76561199198153412,Ezequiel. [Washed],public,EU,17.0,3.0,Champion II Division 3,1375.0,5.0,0.0,7.0,11.0,1393.0,21.884695,48.71566,1,Striker
+1v1,1,xbox:0061af72f3010900,CaliBoy5335,public,USW,15.0,1.0,Diamond III Division 1,1095.0,3.0,0.0,3.0,8.0,879.0,19.360687,50.185284,1,Striker
+1v1,1,xbox:1f3dcd0500000900,FLYINATTACKDOG,public,USW,9.0,2.0,Gold III Division 2,638.0,0.0,0.0,0.0,0.0,2.0,0.0,74.049515,1,Anchor
+1v1,1,xbox:322f247ffd010900,LukeSkyHopper13,public,USW,6.0,3.0,Silver III Division 3,476.0,7.0,0.0,2.0,10.0,1158.0,20.968504,42.571873,1,Striker
+1v1,1,xbox:3ff93eb0f2010900,Xav7254,public,USC,6.0,2.0,Silver III Division 2,458.0,4.0,0.0,5.0,7.0,1114.0,17.929585,55.444046,1,Striker
+1v1,1,xbox:478cb276f2010900,dachshuno,user_upload,USE,16.0,2.0,Champion I Division 2,1225.0,2.0,0.0,0.0,4.0,352.0,9.789212,58.877945,1,Striker
+1v1,1,xbox:4a5ff38ffa010900,Frida Mimi,public,USE,13.0,3.0,Diamond I Division 3,975.0,2.0,0.0,2.0,8.0,630.0,20.957008,47.87948,1,Striker
+1v1,1,xbox:587183cdfc010900,JustAquint,public,OCE,9.0,2.0,Gold III Division 2,638.0,2.0,0.0,1.0,5.0,578.0,18.430178,48.701088,1,Striker
+1v1,1,xbox:58df3e3df9010900,Timmy218305,public,USC,6.0,2.0,Silver III Division 2,458.0,5.0,0.0,1.0,9.0,907.0,32.100792,34.841213,1,Striker
+1v1,1,xbox:59c89e43fe010900,YXONGKISKII,public,USC,4.0,4.0,Silver I Division 4,374.0,5.0,0.0,1.0,6.0,927.0,33.81128,42.45083,1,Striker
+1v1,1,xbox:5a494b0c00000900,Benzilla1O,public,USE,13.0,3.0,Diamond I Division 3,975.0,0.0,0.0,0.0,1.0,40.0,28.131842,37.766506,1,Playmaker
+1v1,1,xbox:609ee873f8010900,Open Attempt,public,USE,14.0,3.0,Diamond II Division 3,1055.0,6.0,0.0,5.0,7.0,1410.0,24.23137,48.417988,1,Striker
+1v1,1,xbox:77f493c2fe010900,Elpaulde10,public,USW,8.0,3.0,Gold II Division 3,596.0,1.0,0.0,1.0,2.0,282.0,8.826099,21.459772,1,Striker
+1v1,1,xbox:88af5eedf0010900,Jack Orford,public,EU,13.0,2.0,Diamond I Division 2,955.0,8.0,0.0,4.0,9.0,1476.0,23.038416,43.137466,1,Striker
+1v1,1,xbox:8d0efc08fe010900,RealyoIPS,public,USC,8.0,1.0,Gold II Division 1,560.0,0.0,0.0,0.0,2.0,122.0,21.799612,42.5427,1,Anchor
+1v1,1,xbox:8f92b3bcf4010900,MooMoo5143,public,EU,5.0,4.0,Silver II Division 4,434.0,2.0,0.0,4.0,3.0,591.0,11.814092,62.619934,1,Striker
+1v1,1,xbox:c466a2c7f6010900,Yoint5908,public,USW,9.0,2.0,Gold III Division 2,638.0,1.0,0.0,1.0,1.0,246.0,7.6804776,71.517334,1,Striker
+1v1,1,xbox:c983970af9010900,TyGuyW527,public,USE,4.0,3.0,Silver I Division 3,356.0,4.0,0.0,1.0,4.0,735.0,17.241732,38.821224,1,Striker
+1v1,1,xbox:e27cb4d7f5010900,ErhAn Is hIm,public,USC,5.0,2.0,Silver II Division 2,398.0,4.0,0.0,0.0,7.0,867.0,28.62959,41.020126,1,Striker
+2v2,2,epic:049b8dc3799e464184f927e18ba6b8da,IndoorRumble959,public,USW,19.0,4.0,Grand Champion I Division 4,1645.0,1.0,0.0,1.0,3.0,348.0,18.897955,52.685303,1,Striker
+2v2,2,epic:0784991669c24e2fa65710695d3f1a28,Skadabou,public,USE,19.0,1.0,Grand Champion I Division 1,1555.0,1.0,0.0,1.0,4.0,358.0,24.336258,42.660816,1,Striker
+2v2,2,epic:0845342d435144ed993711a3411f3f94,Portero_Joey,public,USW,10.0,2.0,Platinum I Division 2,715.0,2.0,1.0,3.0,4.0,761.0,18.886703,52.199978,1,Striker
+2v2,2,epic:086826ee9bdd4a888e83309811ce39cd,sorry mom0,public,EU,15.0,4.0,Diamond III Division 4,1155.0,0.0,2.0,1.0,1.0,359.0,16.993006,51.41608,1,Anchor
+2v2,2,epic:0a80121d4c6148cb84411e364fddcd25,Juju390,public,USW,19.0,1.0,Grand Champion I Division 1,1555.0,0.0,2.0,3.0,6.0,521.0,30.193428,39.901592,1,Anchor
+2v2,2,epic:10777482aa0b4846a8b9410430baec2f,squikeay,public,EU,11.0,3.0,Platinum II Division 3,815.0,2.0,0.0,1.0,3.0,434.0,17.479176,50.972775,1,Striker
+2v2,2,epic:10ae849cff14428ba0090bb51f5dcf91,FetusStompah,public,USE,12.0,2.0,Platinum III Division 2,875.0,0.0,0.0,1.0,0.0,117.0,20.720467,53.846878,1,Anchor
+2v2,2,epic:13d2219d47564578a5eed298c251efad,Hydrictus,public,EU,15.0,4.0,Diamond III Division 4,1155.0,3.0,0.0,3.0,4.0,761.0,20.565453,46.120342,1,Striker
+2v2,2,epic:1869ad40352342a48e828a11cd9fe8ea,Zomber_Wolf,public,USW,19.0,2.0,Grand Champion I Division 2,1585.0,1.0,0.0,1.0,4.0,342.0,16.402328,55.625286,1,Striker
+2v2,2,epic:1f4dd0d12d6441cfb5703294d02522fe,patrici0 star HN,public,EU,14.0,3.0,Diamond II Division 3,1055.0,0.0,0.0,2.0,1.0,235.0,15.944974,55.873844,1,Anchor
+2v2,2,epic:260ee08aa2124a7d8bbde423614a4d71,How_DID_I.,public,EU,16.0,4.0,Champion I Division 4,1285.0,2.0,1.0,0.0,4.0,376.0,26.89626,39.17959,1,Striker
+2v2,2,epic:2fccaa02c7b844fbadbc2dbed0969007,TAQUERIAS BETO,public,USC,9.0,2.0,Gold III Division 2,638.0,0.0,2.0,1.0,0.0,313.0,17.8363,49.063263,1,Anchor
+2v2,2,epic:31f0a29ef0f54d4b8a0bb78a6ea00587,Kindervss,public,EU,14.0,4.0,Diamond II Division 4,1075.0,2.0,0.0,1.0,4.0,512.0,22.47164,45.509144,1,Striker
+2v2,2,epic:32eaf66c470b455997e702e6550f00f2,Cr4ckD34l3r500,public,EU,14.0,4.0,Diamond II Division 4,1075.0,1.0,2.0,2.0,4.0,476.0,23.448626,47.5586,1,Anchor
+2v2,2,epic:331da6d7a269421096aa3eb030133714,wwwowwwa1,public,EU,16.0,3.0,Champion I Division 3,1255.0,0.0,0.0,3.0,0.0,273.0,13.873422,45.416363,1,Anchor
+2v2,2,epic:3a07c82270bd46aaa721d2c934bcbbc6,Rycea`OTL,public,OCE,13.0,4.0,Diamond I Division 4,995.0,0.0,1.0,0.0,1.0,102.0,15.100419,56.02513,1,Anchor
+2v2,2,epic:3aab557948f84d53a04deadb827fd0ba,LightskinHottie,public,USW,18.0,4.0,Champion III Division 4,1525.0,2.0,0.0,2.0,3.0,510.0,20.471378,47.79389,1,Striker
+2v2,2,epic:3f507cb532e6484c868df1d41b238dbe,JOZOPO,public,EU,16.0,3.0,Champion I Division 3,1255.0,4.0,0.0,2.0,7.0,850.0,15.457818,59.279057,1,Striker
+2v2,2,epic:401b30c5751d4c02b40212f24835f92d,CrackDealer501,public,EU,15.0,1.0,Diamond III Division 1,1095.0,3.0,1.0,1.0,5.0,599.0,23.40368,45.9524,1,Striker
+2v2,2,epic:43ca271fdf8a4cefa36c68ea7feb33cb,YazZ_BD2,public,EU,15.0,1.0,Diamond III Division 1,1095.0,4.0,0.0,2.0,6.0,744.0,22.108635,45.77606,1,Striker
+2v2,2,epic:4c794f1d944f40b3a882a70f27c3758b,chaaneel.,public,EU,22.0,2.0,Supersonic Legend,1990.0,3.0,0.0,0.0,5.0,491.0,17.586182,45.92361,2,Striker
+2v2,2,epic:4f5ed597320043bd8dbb91cfa6b30920,Cinnamonwand55,public,USW,17.0,4.0,Champion II Division 4,1405.0,2.0,1.0,0.0,2.0,416.0,19.8691,54.46723,1,Striker
+2v2,2,epic:550994d69f4b4d82863c7ab82ded351e,issyrl,public,EU,16.0,4.0,Champion I Division 4,1285.0,0.0,1.0,2.0,5.0,312.0,34.895184,34.26103,1,Anchor
+2v2,2,epic:569736c66c7141c6adcc844f3002d5e0,enr1qe,public,EU,11.0,3.0,Platinum II Division 3,815.0,5.0,0.0,0.0,5.0,749.0,15.661938,54.1936,1,Striker
+2v2,2,epic:585bd851dec94fb19ad9f9c9551e351c,gracz3457,public,EU,7.0,2.0,Gold I Division 2,518.0,2.0,0.0,0.0,3.0,504.0,20.452435,49.67644,1,Striker
+2v2,2,epic:702ecc7ac3f64092a263345b5edeb01c,pro in geoguessr,public,USC,19.0,3.0,Grand Champion I Division 3,1615.0,1.0,0.0,2.0,5.0,510.0,26.966589,41.006706,1,Striker
+2v2,2,epic:76696e461530455e80a4b18e30c2ea78,STRANGER97jca,public,IND,15.0,2.0,Diamond III Division 2,1115.0,3.0,0.0,1.0,7.0,627.0,26.359732,42.165844,1,Striker
+2v2,2,epic:77a02c5bbd644f15844ea8b900e5bf69,"Ke,ve",public,EU,14.0,4.0,Diamond II Division 4,1075.0,0.0,3.0,2.0,2.0,480.0,20.626749,52.84705,1,Anchor
+2v2,2,epic:7ef89b6347d8448f8678fe3219c9544a,InvasiveCarrot4,public,USE,18.0,2.0,Champion III Division 2,1465.0,1.0,0.0,0.0,2.0,296.0,17.722658,41.61912,1,Striker
+2v2,2,epic:81c258ff9f0c400293e4fa0af3e19145,JustGrimeTTV,public,USE,18.0,2.0,Champion III Division 2,1465.0,3.0,3.0,4.0,3.0,946.0,17.386427,50.850246,1,Anchor
+2v2,2,epic:8edb733e7d8348d79eb1616b5a9b859b,Vullax,public,USW,19.0,3.0,Grand Champion I Division 3,1615.0,0.0,0.0,0.0,5.0,186.0,21.932592,41.495205,1,Playmaker
+2v2,2,epic:93a7e28d5349485e94defccffa0ebec9,Fluirox.,public,EU,16.0,4.0,Champion I Division 4,1285.0,1.0,0.0,2.0,2.0,425.0,30.63345,38.375935,1,Striker
+2v2,2,epic:93bca06cfa714d2aa81b0101527f7817,ItsGursh,public,USW,16.0,4.0,Champion I Division 4,1285.0,1.0,2.0,0.0,3.0,518.0,21.620083,54.68492,1,Anchor
+2v2,2,epic:954855c41f034cd0be7f84dcba0a018c,TANKs1366,public,OCE,15.0,4.0,Diamond III Division 4,1155.0,2.0,0.0,1.0,3.0,447.0,11.783473,62.086304,1,Striker
+2v2,2,epic:977bc26f1c86443ebcf153eb982c5268,BoundlessBat2582,public,EU,12.0,4.0,Platinum III Division 4,915.0,1.0,0.0,2.0,5.0,437.0,21.046349,42.838776,1,Striker
+2v2,2,epic:99065111e7a94ffe8df227edc1b1f634,aj_playzTV,public,OCE,15.0,2.0,Diamond III Division 2,1115.0,2.0,1.0,1.0,3.0,396.0,28.158882,37.573383,1,Striker
+2v2,2,epic:9c4f26345db84dd091be192f74c99e0d,HwLongUBenWidHer,public,USW,19.0,2.0,Grand Champion I Division 2,1585.0,3.0,0.0,2.0,3.0,612.0,19.866108,51.732876,1,Striker
+2v2,2,epic:9d30c2b8cd7a4f27bf81f850b38dec22,Kedizz23,public,EU,16.0,2.0,Champion I Division 2,1225.0,1.0,1.0,1.0,2.0,366.0,19.990635,54.60581,1,Anchor
+2v2,2,epic:a0f32b345b294da581ed90390e566ee2,6jB?,public,EU,15.0,4.0,Diamond III Division 4,1155.0,1.0,2.0,0.0,5.0,362.0,31.318136,37.97003,1,Playmaker
+2v2,2,epic:a133775693d9468b8b91ed99a421d67f,ollerzz,public,USC,19.0,3.0,Grand Champion I Division 3,1615.0,1.0,0.0,4.0,2.0,620.0,10.536704,59.85022,1,Striker
+2v2,2,epic:a3492daa06f34e6585f5871ec4d38caf,RawJellyFish,public,USW,19.0,3.0,Grand Champion I Division 3,1615.0,1.0,0.0,2.0,3.0,472.0,26.699703,42.273212,1,Striker
+2v2,2,epic:a97bdb5f088b4c0ab01f258d56c9ebe9,julio3835u,public,USC,9.0,2.0,Gold III Division 2,638.0,2.0,0.0,0.0,2.0,378.0,21.990343,45.542343,1,Striker
+2v2,2,epic:a9f0cbf6b7194ad58857ec98796c0a11,er_sigala,public,EU,14.0,4.0,Diamond II Division 4,1075.0,0.0,0.0,0.0,1.0,124.0,19.424715,47.922146,1,Anchor
+2v2,2,epic:ab0cddb9998c4b579b2c91d0510cbfb9,Origami Box,public,USC,9.0,2.0,Gold III Division 2,641.6,2.6,0.2,0.6,4.2,482.0,24.1289498,42.363718,5,Striker
+2v2,2,epic:acb176f3a1b3445abfd33c5e7b8c291a,B-02d1,public,EU,16.0,4.0,Champion I Division 4,1285.0,1.0,0.0,1.0,5.0,381.0,18.811281,46.699245,1,Striker
+2v2,2,epic:b051894bccf442d695814e13294fb415,Luizin0,public,EU,15.0,4.0,Diamond III Division 4,1155.0,2.0,0.0,2.0,4.0,450.0,16.593193,54.502438,1,Striker
+2v2,2,epic:ba0134cd27c740d8b7e5e3a4d8b1fa01,b^arack obama,public,USW,18.0,3.0,Champion III Division 3,1495.0,2.0,0.0,2.0,5.0,544.0,22.595053,48.20615,1,Striker
+2v2,2,epic:bc49df546e1a46958ebae332ad46dfe8,Schitzos,public,EU,12.0,3.0,Diamond II Division 3,925.0,1.25,0.75,1.25,2.75,435.5,23.67201325,46.1996895,4,Striker
+2v2,2,epic:be2b2df5ede14d3f872133711cb70a04,xUKWNx,public,USE,18.0,4.0,Champion III Division 4,1525.0,1.0,0.0,2.0,2.0,441.0,23.21796,46.505432,1,Striker
+2v2,2,epic:bf8fe811cd0c4b918aa29c17cceec70e,MisteryProwler,public,EU,15.0,3.0,Champion I Division 3,1181.0,1.6,0.4,1.4,4.6,463.0,24.2772746,46.2833082,5,Striker
+2v2,2,epic:c522ba4a85cf4a26bb4538107c2eb88f,ander sousou,public,USC,8.0,4.0,Gold II Division 4,614.0,1.0,1.0,0.0,2.0,423.0,28.13471,38.229584,1,Playmaker
+2v2,2,epic:cab3828b60504b03bf6bd083445c2bfb,LuckyKeanu,public,EU,12.0,2.0,Platinum III Division 2,875.0,1.0,0.0,1.0,2.0,336.0,11.557537,51.41265,1,Striker
+2v2,2,epic:cc0f0b2647044535b3b858c732999284,JuStfoRfun2120,public,EU,15.0,1.0,Diamond III Division 1,1095.0,2.0,1.0,0.0,3.0,406.0,23.520985,44.536938,1,Striker
+2v2,2,epic:d352f722a75643de903f409bd62a488e,CatalyzeBoostd,public,USC,6.0,4.0,Silver III Division 4,494.0,2.0,0.0,0.0,2.0,294.0,18.256086,51.13189,1,Striker
+2v2,2,epic:d84e06c8476c4cda851d5370f1b58e7d,CuidadoConEl EDU,public,USC,19.0,3.0,Grand Champion I Division 3,1615.0,0.0,1.0,1.0,2.0,278.0,27.188627,36.256428,1,Playmaker
+2v2,2,epic:d8db80418527403ea0a37372a74053ec,KAllZ3R,public,USE,18.0,2.0,Champion III Division 2,1465.0,0.0,2.0,0.0,5.0,352.0,29.76665,40.818096,1,Playmaker
+2v2,2,epic:db0fe127c57443e2ae3d863f4ba93ee5,javichu37,public,EU,16.0,2.0,Champion I Division 2,1225.0,1.0,3.0,2.0,4.0,628.0,25.190126,42.47217,1,Anchor
+2v2,2,epic:dd7889d8ede9429e8dc1438381b5d72c,AlexGames14.,public,EU,7.0,3.0,Gold I Division 3,536.0,1.4,0.4,1.2,3.0,453.6,29.021893999999996,41.024636,5,Striker
+2v2,2,epic:e394ad8695eb4c5c9acc12cec9283ac0,IYFNN BABALONI,public,EU,13.0,2.0,Diamond I Division 2,955.0,4.0,0.0,6.0,7.0,1078.0,14.737756,55.24254,1,Striker
+2v2,2,epic:f811e9b1fd4948b8a04b820ad372a8ac,SanPe0709,public,USW,17.0,3.0,Champion II Division 3,1375.0,3.0,1.0,3.0,10.0,868.0,33.860535,38.86404,1,Striker
+2v2,2,epic:fe3ca8ef10ca4033b26b8919e1ea51b7,distortion2112,public,USE,11.5,3.0,Platinum III Division 4,855.0,3.0,0.5,0.5,4.0,562.0,16.354053,50.087595,2,Striker
+2v2,2,ps4:AdratmL2R2,AdratmL2R2,public,EU,12.0,1.0,Platinum III Division 1,855.0,2.0,0.0,0.0,3.0,314.0,12.146302,53.403492,1,Striker
+2v2,2,ps4:Angel24102010,Angel24102010,public,USC,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,0.0,1.0,206.0,18.238428,55.073116,1,Anchor
+2v2,2,ps4:Big-Boi_PaGoGo,Big-Boi_PaGoGo,public,USW,17.0,3.0,Champion II Division 3,1375.0,2.0,1.0,0.0,4.0,538.0,21.017149,49.031925,1,Striker
+2v2,2,ps4:BlkN7,BlkN7,public,EU,15.0,4.0,Diamond III Division 4,1155.0,1.0,0.0,3.0,3.0,477.0,14.64706,52.43375,1,Striker
+2v2,2,ps4:Claw_AYT,Claw_AYT,public,EU,7.0,3.0,Gold I Division 3,536.0,0.0,0.0,3.0,2.0,386.0,16.862123,57.508717,1,Anchor
+2v2,2,ps4:DAVLFC,DAVLFC,public,EU,7.0,4.0,Gold I Division 4,554.0,3.0,0.0,0.0,3.0,475.0,17.988018,53.646255,1,Striker
+2v2,2,ps4:DYBOT7,DYBOT7,public,EU,16.0,4.0,Champion I Division 4,1285.0,0.0,1.0,1.0,5.0,308.0,29.70357,35.635395,1,Playmaker
+2v2,2,ps4:DutchGijs03,DutchGijs03,public,EU,16.0,4.0,Champion I Division 4,1285.0,1.0,1.0,1.0,3.0,367.0,14.5590925,52.79995,1,Anchor
+2v2,2,ps4:Featherman666,Featherman666,public,USC,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,2.0,3.0,444.0,14.6318,55.416878,1,Striker
+2v2,2,ps4:Hen__XD,Hen__XD,public,USE,12.0,3.0,Platinum III Division 3,895.0,0.0,0.0,0.0,0.0,38.0,15.985274,56.713814,1,Anchor
+2v2,2,ps4:HuesusKleis23,HuesusKleis23,public,USE,12.0,3.0,Platinum III Division 3,895.0,3.0,1.0,0.0,4.0,713.0,21.56624,49.508606,1,Striker
+2v2,2,ps4:JesIsaac,JesIsaac,public,USW,10.0,3.0,Platinum I Division 3,735.0,1.0,0.0,0.0,1.0,304.0,13.283266,58.92693,1,Striker
+2v2,2,ps4:Kayez2x,Kayez2x,public,EU,16.0,3.0,Champion I Division 3,1255.0,2.0,0.0,3.0,7.0,666.0,30.280056,40.956066,1,Striker
+2v2,2,ps4:LittleGamer-13,LittleGamer-13,public,USC,8.0,3.0,Gold II Division 3,596.0,2.0,1.0,0.0,6.0,565.0,21.633911,48.05395,1,Striker
+2v2,2,ps4:NemoStar2017,NemoStar2017,public,USE,17.0,3.0,Champion II Division 3,1375.0,3.0,1.0,2.0,3.0,657.0,27.299212,42.017693,1,Striker
+2v2,2,ps4:OLLIE_OZZY123,OLLIE_OZZY123,public,USE,12.0,2.0,Platinum III Division 2,875.0,0.0,0.0,0.0,1.0,84.0,21.01797,54.05024,1,Anchor
+2v2,2,ps4:ReRuud,ReRuud,public,EU,16.0,3.0,Champion I Division 3,1255.0,2.0,1.0,4.0,4.0,804.0,16.449768,56.48183,1,Striker
+2v2,2,ps4:RoroLaPepite69,RoroLaPepite69,public,EU,16.0,4.0,Champion I Division 4,1285.0,3.0,0.0,1.0,5.0,583.0,20.689432,37.866547,1,Striker
+2v2,2,ps4:Shyqr,Shyqr,public,USC,9.0,3.0,Gold III Division 3,656.0,1.0,1.0,1.0,2.0,344.0,26.890354,35.311024,1,Playmaker
+2v2,2,ps4:Th0m4s-Wa114c304,Th0m4s-Wa114c304,public,EU,7.0,3.0,Gold I Division 3,536.0,1.0,0.0,2.0,4.0,393.0,35.39276,34.739746,1,Striker
+2v2,2,ps4:UnITeD-_-Adam,UnITeD-_-Adam,public,EU,16.0,3.0,Champion I Division 3,1255.0,1.0,3.0,0.0,7.0,567.0,20.496061,40.332195,1,Playmaker
+2v2,2,ps4:Victaco212,Victaco212,public,EU,15.0,4.0,Diamond III Division 4,1155.0,2.0,2.0,2.0,7.0,660.0,22.209179,48.469906,1,Anchor
+2v2,2,ps4:aljohns44,aljohns44,public,USE,12.0,3.0,Platinum III Division 3,895.0,2.0,1.0,1.0,2.0,570.0,22.280987,49.213737,1,Striker
+2v2,2,ps4:andymiamor10,andymiamor10,public,USC,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,1.0,2.0,284.0,14.293049,53.100933,1,Striker
+2v2,2,ps4:cleggster121,cleggster121,public,EU,7.0,3.0,Gold I Division 3,536.0,0.0,0.0,0.0,2.0,130.0,14.766124,58.797752,1,Anchor
+2v2,2,ps4:clipped_by_Karlo,clipped_by_Karlo,public,EU,7.0,3.0,Gold I Division 3,536.0,1.0,0.0,0.0,1.0,230.0,28.812918,45.962276,1,Striker
+2v2,2,ps4:dieselrogo,dieselrogo,public,EU,7.0,3.0,Gold I Division 3,536.0,0.0,1.0,0.0,2.0,274.0,19.465176,54.519684,1,Anchor
+2v2,2,ps4:grabite_,grabite_,public,EU,15.0,2.0,Diamond III Division 2,1115.0,0.0,2.0,4.0,3.0,517.0,29.540033,38.601265,1,Anchor
+2v2,2,ps4:hermanproandre,hermanproandre,public,EU,13.0,3.0,Diamond I Division 3,975.0,0.0,0.0,2.0,2.0,258.0,12.038951,58.653717,1,Anchor
+2v2,2,ps4:idk_who_rj,idk_who_rj,public,USC,7.0,4.0,Gold I Division 4,554.0,2.0,0.0,1.0,4.0,412.0,21.637154,50.211727,1,Striker
+2v2,2,ps4:jay_gaming00176,jay_gaming00176,public,EU,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,0.0,2.0,160.0,20.20618,49.363358,1,Anchor
+2v2,2,ps4:jdmiller84,jdmiller84,public,USW,10.0,2.0,Platinum I Division 2,715.0,2.0,0.0,0.0,2.0,482.0,27.008734,41.590816,1,Striker
+2v2,2,ps4:jo_nny2,jo_nny2,public,USC,9.0,2.0,Gold III Division 2,638.0,2.0,0.0,2.0,2.0,414.0,12.37269,62.508316,1,Striker
+2v2,2,ps4:jose_to_goodfr,jose_to_goodfr,public,USC,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,1.0,1.0,210.0,28.248835,44.342327,1,Anchor
+2v2,2,ps4:lewis_yz11,lewis_yz11,public,EU,7.0,3.0,Gold I Division 3,536.0,1.0,0.0,0.0,2.0,256.0,22.443142,54.40717,1,Striker
+2v2,2,ps4:nounoulleYT,nounoulleYT,public,EU,15.0,2.0,Diamond III Division 2,1115.0,0.0,0.0,1.0,3.0,289.0,12.402936,63.728943,1,Anchor
+2v2,2,ps4:puravida1988,puravida1988,public,EU,8.0,1.0,Gold II Division 1,560.0,2.0,1.0,1.0,2.0,408.0,20.283342,50.721863,1,Striker
+2v2,2,ps4:raul2009k,raul2009k,public,EU,16.0,4.0,Champion I Division 4,1285.0,1.0,0.0,2.0,1.0,382.0,14.650604,48.59945,1,Striker
+2v2,2,ps4:social_makrel,social_makrel,public,EU,13.0,3.0,Diamond I Division 3,975.0,2.0,1.0,2.0,7.0,582.0,18.67766,54.005142,1,Striker
+2v2,2,ps4:spangly_laze34,spangly_laze34,public,EU,7.0,3.0,Gold I Division 3,536.0,0.0,1.0,0.0,1.0,258.0,15.0639305,58.26865,1,Anchor
+2v2,2,ps4:tryzen444,tryzen444,public,EU,14.0,2.0,Diamond II Division 2,1035.0,2.0,0.0,1.0,8.0,548.0,16.89365,56.773167,1,Striker
+2v2,2,ps4:xHypnotiks,xHypnotiks,public,USW,18.0,4.0,Champion III Division 4,1525.0,1.0,0.0,1.0,7.0,436.0,27.909737,45.133064,1,Striker
+2v2,2,ps4:xRxVengerRzz,xRxVengerRzz,public,USC,9.0,2.0,Gold III Division 2,638.0,1.0,0.0,0.0,1.0,220.0,12.117058,55.932632,1,Striker
+2v2,2,ps4:xx_nicco_fire,xx_nicco_fire,public,EU,7.0,4.0,Gold I Division 4,554.0,1.0,0.0,0.0,2.0,284.0,17.90264,44.399445,1,Striker
+2v2,2,steam:76561197971012319,Wendell,public,EU,14.0,3.0,Diamond II Division 3,1055.0,0.0,0.0,2.0,2.0,372.0,25.71904,48.141197,1,Anchor
+2v2,2,steam:76561198028725327,MesaFlake,public,EU,14.0,1.0,Diamond II Division 1,1015.0,1.0,1.0,5.0,1.0,702.0,18.730946,43.807156,1,Anchor
+2v2,2,steam:76561198040320423,duhhbzz,public,USC,7.0,4.0,Gold I Division 4,554.0,1.0,1.0,0.0,4.0,327.0,22.504774,46.381992,1,Anchor
+2v2,2,steam:76561198077425518,Yonni,public,USW,19.0,2.0,Grand Champion I Division 2,1585.0,2.25,0.5,1.0,4.25,518.5,23.0605685,43.163961,4,Striker
+2v2,2,steam:76561198079600157,Ursa.,public,USE,18.0,3.0,Champion III Division 3,1495.0,3.0,0.0,1.0,5.0,542.0,14.233262,54.49458,1,Striker
+2v2,2,steam:76561198084975902,LeeAndersn,public,EU,12.0,3.0,Platinum III Division 3,895.0,0.0,2.0,2.0,1.0,355.0,24.758226,48.049133,1,Anchor
+2v2,2,steam:76561198095921416,daydropper,public,USW,19.0,2.0,Grand Champion I Division 2,1585.0,0.0,1.0,1.0,2.0,236.0,21.235197,52.280426,1,Anchor
+2v2,2,steam:76561198105932350,alab11,public,USW,18.0,3.0,Champion III Division 3,1495.0,1.0,0.0,1.0,4.0,401.0,29.155115,48.068577,1,Striker
+2v2,2,steam:76561198124106056,Garlic Crostini,public,EU,15.0,2.0,Diamond III Division 2,1115.0,4.0,0.0,2.0,3.0,699.0,34.24318,38.155502,1,Striker
+2v2,2,steam:76561198132132424,TurnipHead,public,USW,18.0,3.0,Champion III Division 3,1495.0,0.0,0.0,3.0,2.0,365.0,18.414465,42.74229,1,Anchor
+2v2,2,steam:76561198132955363,Moose,public,USE,18.0,3.0,Champion III Division 3,1459.0,1.3,0.3,1.4,3.7,431.2,18.07371565,50.165549,10,Striker
+2v2,2,steam:76561198150274312,Yodin,public,USE,18.0,2.0,Champion III Division 2,1465.0,1.0,0.0,3.0,4.0,614.0,25.689604,47.747803,1,Striker
+2v2,2,steam:76561198199901191,AlooFruity,public,IND,15.0,2.0,Diamond III Division 2,1115.0,0.0,1.0,3.0,3.0,371.0,15.346117,58.269135,1,Anchor
+2v2,2,steam:76561198210682145,Shadow,public,OCE,15.0,2.0,Diamond III Division 2,1115.0,3.0,1.0,1.0,2.0,546.0,20.5325,49.407154,1,Striker
+2v2,2,steam:76561198271777501,wintrysphere,public,IND,15.0,2.0,Diamond III Division 2,1115.0,2.0,2.0,1.0,3.0,552.0,29.989462,34.820198,1,Playmaker
+2v2,2,steam:76561198289610054,Atow,public,EU,22.0,2.0,Supersonic Legend,1990.0,1.0,1.0,1.0,5.0,487.0,23.87852,43.02273,2,Anchor
+2v2,2,steam:76561198303309168,obito,public,EU,16.0,4.0,Champion I Division 4,1285.0,0.0,2.0,6.0,2.0,696.0,13.205575,60.911163,1,Anchor
+2v2,2,steam:76561198312469422,Dozen #44,public,USE,18.0,2.0,Champion III Division 2,1465.0,0.0,0.0,0.0,0.0,152.0,25.34006,43.725792,1,Anchor
+2v2,2,steam:76561198322775658,NoTaSsE,public,EU,17.0,1.0,Champion II Division 1,1315.0,2.0,0.0,0.0,7.0,462.0,21.156883,46.856106,1,Striker
+2v2,2,steam:76561198350369423,Eligrive,public,EU,16.0,4.0,Champion I Division 4,1285.0,1.5,0.0,2.0,2.0,449.0,21.233563,46.301511500000004,2,Striker
+2v2,2,steam:76561198383435927,Doug,public,USE,18.0,4.0,Champion III Division 4,1525.0,2.0,1.0,3.0,5.0,585.0,26.21559,45.01014,1,Striker
+2v2,2,steam:76561198409784238,Ants.,public,USW,18.0,4.0,Champion III Division 4,1525.0,1.0,1.0,1.0,4.0,502.0,16.076353,56.576355,1,Anchor
+2v2,2,steam:76561198426405975,Anna,public,USW,17.0,3.0,Champion II Division 3,1375.0,0.0,0.0,5.0,2.0,398.0,10.880139,63.104267,1,Anchor
+2v2,2,steam:76561198803382370,Bungsneeze,public,USE,18.0,3.0,Champion III Division 3,1495.0,4.0,1.0,1.0,6.0,824.0,21.99296,44.524494,1,Striker
+2v2,2,steam:76561198858425076,MinLoX,public,EU,22.0,2.0,Supersonic Legend,1990.0,0.0,0.0,3.0,2.0,314.0,21.729616,45.545788,2,Anchor
+2v2,2,steam:76561198872627635,MaxWyrd,public,EU,16.0,2.0,Champion I Division 2,1225.0,3.0,0.0,3.0,3.0,721.0,22.13804,46.179893,1,Striker
+2v2,2,steam:76561198878964613,Corporate slave | Rocket league.,public,IND,15.0,3.0,Diamond III Division 3,1135.0,2.0,0.0,0.0,3.0,360.0,17.475885,59.306694,1,Striker
+2v2,2,steam:76561198880110493,Lomachenko,public,USW,19.0,1.0,Grand Champion I Division 1,1555.0,1.0,1.0,4.0,4.0,668.0,17.441093,54.952217,1,Anchor
+2v2,2,steam:76561198974829567,chubi,public,USW,19.0,2.0,Grand Champion I Division 2,1585.0,2.0,1.0,1.0,5.0,530.0,27.60011,42.64125,1,Striker
+2v2,2,steam:76561198980845093,DEAD 1NS1DE,public,EU,17.0,1.0,Champion II Division 1,1315.0,0.0,1.0,2.0,3.0,389.0,25.894331,41.5732,1,Anchor
+2v2,2,steam:76561199013030566,juicy,public,EU,22.0,2.0,Supersonic Legend,1990.0,0.0,0.0,3.0,1.0,371.0,14.3671255,47.652645,2,Anchor
+2v2,2,xbox:01fc8cd9f2010900,Chef Cado,public,USE,17.0,4.0,Champion II Division 4,1405.0,2.0,2.0,1.0,3.0,520.0,23.371473,42.24344,1,Anchor
+2v2,2,xbox:10c42ca5ff010900,MTNHUNTER6841,public,USW,17.0,3.0,Champion II Division 3,1375.0,1.0,2.0,2.0,1.0,514.0,16.418722,55.26659,1,Anchor
+2v2,2,xbox:14ed429df5010900,SSG Esport,public,EU,17.0,1.0,Champion II Division 1,1315.0,1.0,0.0,0.0,2.0,264.0,14.390434,58.82583,1,Striker
+2v2,2,xbox:165b4f0b00000900,TheMuffinMan022,public,USE,18.0,3.0,Champion III Division 3,1495.0,2.0,0.0,0.0,4.0,366.0,15.062471,49.032856,1,Striker
+2v2,2,xbox:198bf90700000900,zPino,public,USE,18.0,4.0,Champion III Division 4,1525.0,3.0,1.0,1.0,4.0,605.0,24.271376,44.539345,1,Striker
+2v2,2,xbox:23107b0100000900,mattmann2007,public,USE,12.0,3.0,Platinum III Division 3,895.0,1.0,0.0,0.0,3.0,236.0,23.081816,41.982143,1,Striker
+2v2,2,xbox:2c28430a00000900,TtvSlatt,public,USC,9.0,3.0,Gold III Division 3,656.0,3.0,1.0,0.0,5.0,575.0,28.223598,45.18719,1,Striker
+2v2,2,xbox:3715fe0000000900,LegitRibs,public,USW,10.0,3.0,Platinum I Division 3,735.0,0.0,1.0,0.0,4.0,392.0,24.343292,47.650158,1,Anchor
+2v2,2,xbox:3a449dbefa010900,ElCuchinero Cuh,public,USW,17.0,3.0,Champion II Division 3,1375.0,3.0,1.0,0.0,6.0,641.0,28.75899,39.120724,1,Striker
+2v2,2,xbox:3b618dadf2010900,Hovsala,public,EU,13.0,4.0,Diamond I Division 4,995.0,3.0,0.0,2.0,5.0,647.0,21.377098,48.0729,1,Striker
+2v2,2,xbox:4b23c459f3010900,GrapemasterX,public,USC,9.0,3.0,Gold III Division 3,656.0,2.0,0.0,0.0,4.0,434.0,23.445232,49.78378,1,Striker
+2v2,2,xbox:4bc5d157f1010900,Jacopo5193,public,EU,7.0,4.0,Gold I Division 4,554.0,4.0,0.0,0.0,6.0,641.0,20.450321,51.725246,1,Striker
+2v2,2,xbox:519c73e8fe010900,Boubou6229,public,EU,14.0,3.0,Diamond II Division 3,1055.0,0.0,0.0,2.0,1.0,298.0,21.576263,45.15885,1,Anchor
+2v2,2,xbox:60fca2fcf9010900,Aymen2450,public,EU,7.0,4.0,Gold I Division 4,554.0,3.0,2.0,0.0,6.0,663.0,21.364693,43.1508,1,Striker
+2v2,2,xbox:68c974d3f7010900,reldoulf,public,EU,11.0,3.0,Platinum II Division 3,815.0,1.0,2.0,1.0,2.0,374.0,17.048483,49.287964,1,Anchor
+2v2,2,xbox:6a57960100000900,jdawg47,public,USC,9.0,1.0,Gold III Division 1,620.0,1.0,0.0,1.0,1.0,338.0,16.081953,49.570587,1,Striker
+2v2,2,xbox:711c94f0f8010900,Leoleggenda,public,EU,7.0,2.0,Gold I Division 2,518.0,1.0,0.0,1.0,1.0,396.0,24.142988,43.939507,1,Striker
+2v2,2,xbox:8407890a00000900,Magnumz123,public,USE,11.0,3.0,Platinum II Division 3,815.0,2.0,2.0,1.0,4.0,552.0,28.0747,40.918182,1,Playmaker
+2v2,2,xbox:90d29b3af9010900,Tryzen 444,public,EU,12.0,4.0,Platinum III Division 4,915.0,1.0,0.0,0.0,3.0,262.0,16.363298,55.227,1,Striker
+2v2,2,xbox:aa986326f6010900,MiniMind3952,public,USC,9.0,3.0,Gold III Division 3,656.0,2.0,1.0,0.0,2.0,460.0,19.617722,52.072403,1,Striker
+2v2,2,xbox:b21336f2f9010900,NRGLightning693,public,USW,17.0,3.0,Champion II Division 3,1375.0,4.0,0.0,1.0,4.0,706.0,15.810714,54.253967,1,Striker
+2v2,2,xbox:c34961abf6010900,Bolbus3352,public,USE,11.0,3.0,Platinum II Division 3,815.0,3.0,1.0,3.0,5.0,724.0,13.072567,57.06321,1,Striker
+2v2,2,xbox:ec7b250100000900,Glory xP,public,USE,17.0,4.0,Champion II Division 4,1405.0,1.0,0.0,1.0,3.0,270.0,18.987343,50.639946,1,Striker
+2v2,2,xbox:edeca7e4f6010900,MaluquinhoBR157,public,EU,14.0,3.0,Diamond II Division 3,1055.0,0.0,0.0,0.0,5.0,264.0,24.646578,46.007103,1,Anchor
+2v2,2,xbox:f90e35d1f7010900,BroMac059,public,USC,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,2.0,0.0,260.0,22.159595,44.799538,1,Anchor
+2v2,2,xbox:fa86a50200000900,CuJo828,public,USE,11.0,2.0,Platinum II Division 2,795.0,3.0,2.0,2.0,4.0,719.0,10.261125,68.19561,1,Striker
+2v2,2,xbox:fb0ffc49fd010900,PicassoRL,public,USW,18.0,1.0,Champion III Division 1,1435.0,1.0,1.0,0.0,3.0,338.0,28.872637,46.594482,1,Anchor
+3v3,3,epic:002a2417e8c040b7a96acc40196e16e2,italiano973,public,EU,13.5,2.0,Diamond II Division 2,995.0,1.5,0.5,1.0,3.5,421.5,21.175248,46.174825,2,Striker
+3v3,3,epic:00dd8476253a4b519ccf10be61398721,CrackDealer502,public,EU,12.0,3.0,Platinum III Division 3,895.0,0.0,1.0,1.0,2.0,216.0,19.19952,58.14121,1,Anchor
+3v3,3,epic:08d2838b77fa40dd82a05f5e71d69588,jojoduckie,public,USW,15.0,2.0,Diamond III Division 2,1115.0,0.0,1.0,0.0,1.0,248.0,18.484453,50.577007,1,Anchor
+3v3,3,epic:0dbbb5999bbd4059b65e0cdd56832c59,KitchenView,public,USE,8.0,3.0,Gold II Division 3,592.4,1.4,0.4,0.2,2.2,270.8,16.3909794,57.8863384,5,Striker
+3v3,3,epic:110edb7f8c31469a9bd892cf1027662b,FlickFury1,public,USC,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,0.0,3.0,168.0,17.931278,62.43022,1,Anchor
+3v3,3,epic:11fd1388c0e34eeb92d97119c1449a9a,ccnbabylobster,public,ASM,9.0,2.0,Gold III Division 2,638.0,0.0,0.0,1.0,0.0,216.0,25.500961,38.771465,1,Playmaker
+3v3,3,epic:1218225de9e64747811e2e83a1cc2c19,Rizler15,public,USE,15.0,3.0,Diamond III Division 3,1135.0,1.0,2.0,1.0,1.0,400.0,27.674433,46.02002,1,Anchor
+3v3,3,epic:191796123edd4e549262c34a3776839d,Jarlot OHanson,public,USC,15.0,3.0,Diamond III Division 3,1135.0,2.0,0.0,0.0,2.0,408.0,28.979046,37.794685,1,Striker
+3v3,3,epic:1964952ce606480184af95f20bcfc5d3,Muee.,public,USC,18.0,4.0,Champion III Division 4,1525.0,1.0,1.0,0.0,5.0,358.0,23.608694,46.4058,1,Anchor
+3v3,3,epic:234589d86d3f4eac97405b172ffbfb34,******** Ghost,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,1.0,2.0,3.0,506.0,21.112307,48.129192,1,Anchor
+3v3,3,epic:29f23807155447c6ba0690160068b8a7,Deasenn,public,ASM,14.0,4.0,Diamond II Division 4,1075.0,0.0,0.0,0.0,3.0,144.0,19.625807,50.20896,1,Anchor
+3v3,3,epic:2a694e22df344aabbddc848c63fa11d9,Lovefromkylie,public,USE,8.0,2.0,Gold II Division 2,578.0,2.0,0.0,1.0,5.0,362.0,22.39782,55.967884,1,Striker
+3v3,3,epic:3120d1c33477468e9ffe2c5f04f4b492,Rxmau,public,USE,8.0,4.0,Gold II Division 4,614.0,2.0,1.0,2.0,5.0,622.0,22.562443,48.79533,1,Striker
+3v3,3,epic:324e594d94134ed1a70d49f5b42eee7e,syancen7,public,USE,8.0,2.0,Gold II Division 2,578.0,1.0,0.0,1.0,1.0,236.0,24.063124,43.61833,1,Striker
+3v3,3,epic:32ad09e531be42db914e7bee76d12186,T0X1C DatBoi,public,USW,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,0.0,4.0,222.0,25.16688,39.36669,1,Striker
+3v3,3,epic:32eaf66c470b455997e702e6550f00f2,Cr4ckD34l3r500,public,EU,13.0,3.0,Diamond I Division 3,975.0,0.0,1.0,1.0,2.0,394.0,18.527575,51.251926,1,Anchor
+3v3,3,epic:33bf596b0ed940d398457c3d5d93f3e4,swald0,public,EU,13.5,2.5,Diamond II Division 2,1005.0,0.5,1.5,0.5,2.5,271.0,19.535156999999998,52.754654,2,Anchor
+3v3,3,epic:34bb7229ebeb4cbb958f86373a2dd3dd,TINYRIIIICK,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,2.0,0.0,192.0,12.668316,54.214756,1,Anchor
+3v3,3,epic:352dbfecb62146279ed5d370b59ac89d,Xx_elmurphy89_xX,public,SAM,14.0,2.0,Diamond II Division 2,1035.0,1.0,1.0,0.0,3.0,378.0,24.69832,51.76763,1,Anchor
+3v3,3,epic:38e60de90d5f4f018fb454c2c46c7d38,DRIZZIY_420,public,USE,7.0,3.0,Gold I Division 3,536.0,1.0,1.0,0.0,1.0,236.0,27.411568,43.425858,1,Anchor
+3v3,3,epic:397342d1100a4265a8e883f3f95ca1bb,J31710,public,USE,8.0,1.0,Gold II Division 1,560.0,0.0,1.0,0.0,1.0,130.0,18.003824,51.809757,1,Anchor
+3v3,3,epic:3b58b59545704ef9bd94769e72b3c59b,Qurr3LL,public,USW,16.0,4.0,Champion I Division 4,1285.0,1.0,2.0,2.0,0.0,440.0,19.68342,46.688873,1,Anchor
+3v3,3,epic:3c10764576ce4b1482e671937f57f347,HandsomePsych,public,USW,15.0,4.0,Diamond III Division 4,1155.0,0.0,0.0,0.0,0.0,102.0,19.877405,50.706394,1,Anchor
+3v3,3,epic:3f507cb532e6484c868df1d41b238dbe,JOZOPO,public,EU,16.0,3.0,Champion I Division 3,1255.0,1.0,1.0,2.0,3.0,448.0,23.952011,45.71653,1,Anchor
+3v3,3,epic:401b30c5751d4c02b40212f24835f92d,CrackDealer501,public,EU,12.0,2.0,Platinum III Division 2,875.0,0.0,0.0,1.0,3.0,218.0,20.367363,52.91616,1,Anchor
+3v3,3,epic:41c16dee4fa6432ea51e1c33032a52db,XTremzLorenz,public,EU,14.0,2.0,Diamond II Division 2,1035.0,1.0,0.0,1.0,2.0,210.0,11.143057,60.90813,1,Striker
+3v3,3,epic:44e860838af544ee99d08ad7a65cfd56,One1ShotKill14,public,USW,15.0,2.0,Diamond III Division 2,1115.0,1.0,0.0,1.0,2.0,258.0,12.196038,59.600983,1,Striker
+3v3,3,epic:45892fe5ca0b475fbe402f919afa5496,Mr.B93,public,EU,13.0,3.0,Diamond I Division 3,975.0,3.0,0.0,1.0,4.0,656.0,17.133928,53.16891,1,Striker
+3v3,3,epic:45bfeeac686d49b6a5074c45186df38a,ttv Lozu,public,USW,18.0,1.0,Champion III Division 1,1435.0,0.0,0.0,0.0,1.0,114.0,16.719893,47.157143,1,Anchor
+3v3,3,epic:4dfc76b7e6194db5971ca8fab0f7c82b,Dashi,public,USW,9.0,2.0,Gold III Division 2,638.0,0.0,1.0,2.0,0.0,265.0,12.930471,61.493607,1,Anchor
+3v3,3,epic:54724714f5d94f8da3f2fba37df98c55,Esco-Massacre,public,USW,15.0,3.0,Diamond III Division 3,1135.0,2.0,0.0,0.0,2.0,292.0,16.723417,45.84428,1,Striker
+3v3,3,epic:56414a604b2f45849cf879fe2fe9d529,Ahxygen,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,1.0,3.0,168.0,18.863754,49.985462,1,Anchor
+3v3,3,epic:573098123c8145f2b2a4922195d34ae1,0Z0_0M0_,public,ASM,9.0,2.0,Gold III Division 2,638.0,0.0,1.0,0.0,0.0,110.0,12.044374,60.081676,1,Anchor
+3v3,3,epic:57aab2dd3a384c47b25fcba4d2422a9f,NAW_Baller,public,USW,15.0,4.0,Diamond III Division 4,1155.0,0.0,0.0,0.0,0.0,120.0,20.33976,43.932835,1,Anchor
+3v3,3,epic:5ffb47ab4c29476ea7e37039993ce51b,HammerRammer98,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,4.0,0.0,404.0,15.942302,56.60395,1,Anchor
+3v3,3,epic:605c2401625f40acb3d30139ad7c786d,sonoran hotdog,public,USW,16.0,4.0,Champion I Division 4,1285.0,0.0,0.0,1.0,0.0,96.0,17.070984,52.33628,1,Anchor
+3v3,3,epic:6914468167834a3f885583f2cf32782f,IM000GI,public,USW,16.0,3.0,Champion I Division 3,1255.0,1.0,2.0,1.0,6.0,488.0,19.285467,54.914055,1,Anchor
+3v3,3,epic:6ad96e84abe442c1beb6dcbbeb8c4840,SILENTREAPER1985,public,USE,7.0,3.0,Gold I Division 3,536.0,1.0,0.0,1.0,1.0,265.0,19.361666,55.642406,1,Striker
+3v3,3,epic:6c9bd5ea9e164ac19775f834751ea292,Rasmustof,public,EU,8.0,3.0,Gold II Division 3,596.0,1.0,0.0,1.0,3.0,264.0,19.288328,49.357697,1,Striker
+3v3,3,epic:6d365985253547aeb2c637db6db65842,702.izz,public,USW,16.0,4.0,Champion I Division 4,1285.0,2.0,1.0,0.0,7.0,418.0,19.235588,45.066925,1,Striker
+3v3,3,epic:7107b897faf94ee9b892a8513761e531,boofpach,public,USW,18.0,2.0,Champion III Division 2,1465.0,1.0,2.0,2.0,4.0,536.0,27.106812,45.1858,1,Anchor
+3v3,3,epic:752158043b4b4592a0a69e1db49801a2,Itskingkobeboii,public,USW,15.0,3.0,Diamond III Division 3,1135.0,0.0,0.0,0.0,0.0,91.0,19.211098,45.812843,1,Anchor
+3v3,3,epic:76c386c148e941a1adeb7646c4593679,DatDutchTooMuch,public,USC,18.0,4.0,Champion III Division 4,1525.0,1.0,0.0,4.0,1.0,470.0,15.863461,53.120014,1,Striker
+3v3,3,epic:7bb78c96b17e484fa25ca33af92776c0,lil.qmkj,public,USE,9.0,1.0,Gold III Division 1,620.0,0.0,0.0,2.0,0.0,192.0,20.010763,52.63068,1,Anchor
+3v3,3,epic:8132b25b6d854b1a94ef49629fdec16f,AmishTurtle23,public,USE,15.0,3.0,Diamond III Division 3,1135.0,1.0,1.0,0.0,4.0,305.0,27.559221,36.02475,1,Playmaker
+3v3,3,epic:81500c8c2ee64d55ab25b45f7f916c8c,jaynogafs,public,USC,18.0,4.0,Champion III Division 4,1525.0,0.0,1.0,1.0,2.0,229.0,18.856668,47.0363,1,Anchor
+3v3,3,epic:8549a88ddf204366bb7d8abd62ffb9b0,FatBuddahaha,public,USE,9.0,1.0,Gold III Division 1,620.0,2.0,1.0,1.0,4.0,486.0,22.615183,47.08306,1,Striker
+3v3,3,epic:89f4d33c28b644b181be552ad7d316b6,AAA_0x5,public,ASM,14.0,3.0,Diamond II Division 3,1055.0,2.0,0.0,0.0,2.0,390.0,25.335556,46.399887,1,Striker
+3v3,3,epic:8cb3c4f7fa2747328d7a3a7f437edae3,Patrick Star 130,public,USE,17.0,2.0,Champion II Division 2,1345.0,2.0,0.0,1.0,5.0,482.0,20.783169,45.278187,1,Striker
+3v3,3,epic:8f9dfa01f60f43e4bbcae45760471734,Isagi Yoichi,public,USW,17.0,1.0,Champion II Division 1,1315.0,0.0,0.0,0.0,0.0,54.0,4.4603524,67.92095,1,Anchor
+3v3,3,epic:933ffb3e4231441382c5ebd0d160b3b4,HP_Lovecraft_cat,public,EU,11.0,3.0,Platinum II Division 3,815.0,0.0,1.0,1.0,2.0,228.0,32.321033,45.221043,1,Anchor
+3v3,3,epic:93822bdff8ad4b7ea37cf5a55fb75368,GD Shazam,public,EU,16.0,3.0,Champion I Division 3,1255.0,1.0,0.0,1.0,5.0,306.0,29.359478,34.916485,1,Striker
+3v3,3,epic:97c5bf2868454c75b651861ab5f8e6f6,dvnjames,public,USE,8.0,3.0,Gold II Division 3,596.0,4.0,0.0,1.0,2.0,599.0,26.936903,41.144535,1,Striker
+3v3,3,epic:99f49afcfebe416b8cd7dba583c7f7e0,ROAD.TO.D3,public,EU,16.0,3.0,Champion I Division 3,1255.0,0.0,1.0,2.0,3.0,428.0,22.349188,47.61024,1,Anchor
+3v3,3,epic:9d33e9abf5fa4561bec0c758e962b4de,Lucifer-303-,public,USE,9.0,2.0,Gold III Division 2,638.0,1.0,1.0,0.0,4.0,244.0,18.973404,55.764866,1,Anchor
+3v3,3,epic:9ecdf2aeee6547c395667c00972b9b67,ASTRA_ARROW,public,ASM,14.0,3.0,Diamond II Division 3,1055.0,0.0,2.0,0.0,2.0,252.0,18.625639,48.40624,1,Anchor
+3v3,3,epic:a1dfe44a126a46d78d40d89fe4241c0d,$!!,public,USW,16.0,4.0,Champion I Division 4,1285.0,1.0,0.0,2.0,1.0,328.0,19.74473,52.487446,1,Striker
+3v3,3,epic:a7fdc39cb4014e1d90256335be5a8886,Crossbar Kingin,public,USC,15.0,2.0,Diamond III Division 2,1115.0,0.0,0.0,1.0,1.0,210.0,19.562801,48.21539,1,Anchor
+3v3,3,epic:a88605a461ba4607a300fbc8b3b985cf,Andresrlsa,public,USE,8.0,3.0,Gold II Division 3,596.0,1.0,1.0,0.0,6.0,314.0,20.575617,43.489506,1,Anchor
+3v3,3,epic:a8d85ac0e4d44e0caaed778427807f22,icy keys,public,USE,9.0,2.0,Gold III Division 2,638.0,1.0,0.0,0.0,1.0,234.0,21.604483,51.68562,1,Striker
+3v3,3,epic:ab0cddb9998c4b579b2c91d0510cbfb9,Origami Box,public,USE,7.0,2.0,Gold III Division 1,503.4,1.5714285714285714,0.42857142857142855,0.14285714285714285,2.7142857142857144,282.0,27.288845857142856,40.439423857142856,7,Striker
+3v3,3,epic:b034d140b5c74ffe83937271e332e86f,biguts.,public,USE,15.0,3.0,Diamond III Division 3,1135.0,0.0,1.0,2.0,2.0,300.0,11.206658,54.42666,1,Anchor
+3v3,3,epic:b0e027dae70c4a478be50b79df90b5ce,DOuhhBaRRelRoLL,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,3.0,2.0,415.0,19.890806,48.7008,1,Anchor
+3v3,3,epic:b14d2989ca414e1cb6d01518ab101f5b,A_H_Heart,public,ASM,15.0,1.0,Diamond III Division 1,1095.0,0.0,0.0,1.0,3.0,196.0,20.43471,53.957973,1,Anchor
+3v3,3,epic:b5d2d9bc57004461a98e774f668acfa0,Nothing_Fishy77,public,USW,9.0,2.0,Gold III Division 2,638.0,3.0,0.0,1.0,3.0,540.0,11.404153,68.314804,1,Striker
+3v3,3,epic:bb9a9f064bf74e3296c85db378ad2535,SymeThursday,public,USE,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,0.0,4.0,204.0,22.695852,46.387424,1,Striker
+3v3,3,epic:bcff113f2b084a4587f445d7eeadc59d,Project Retals,public,ASM,9.0,2.0,Gold III Division 2,638.0,2.0,0.0,1.0,3.0,368.0,17.308102,50.997955,1,Striker
+3v3,3,epic:bf8fe811cd0c4b918aa29c17cceec70e,MisteryProwler,public,EU,16.0,1.0,Champion I Division 1,1195.0,0.0,0.0,4.0,0.0,376.0,9.314082,65.91906,1,Anchor
+3v3,3,epic:c0440f814e7d45769d13f64ce39a6f5a,Bigjama,public,EU,13.0,3.0,Diamond I Division 3,975.0,0.0,0.0,0.0,2.0,252.0,20.421381,52.944485,1,Anchor
+3v3,3,epic:c36af6fe4cab4a9a95b2b800a2d0a27f,000000000,public,USE,7.0,2.0,Gold I Division 2,518.0,1.0,0.0,0.0,1.0,218.0,16.596718,50.923855,1,Striker
+3v3,3,epic:c69369544c3c424f9a88aa1959d1fe02,Marsin0,public,ASM,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,1.0,1.0,159.0,24.926489,37.92779,1,Playmaker
+3v3,3,epic:c892ca06af744ffdb5bf9b6f16226ba4,MizenShotz,public,USE,8.0,4.0,Gold II Division 4,614.0,0.0,0.0,1.0,2.0,176.0,24.929195,47.48499,1,Anchor
+3v3,3,epic:c93221b8ef82492c8fd499e00db82064,dont_get_nervy,public,USE,17.0,2.0,Champion II Division 2,1345.0,0.0,2.0,2.0,2.0,398.0,27.901117,36.131447,1,Anchor
+3v3,3,epic:c94899537d6441488a3f50b5ea0eb5f8,Stumppii,public,USC,14.0,4.0,Diamond II Division 4,1075.0,0.0,0.0,1.0,0.0,199.0,10.542555,57.94198,1,Anchor
+3v3,3,epic:ceaebd8d79304222b5537f397257ba68,Pet Popcorn,public,USW,17.0,4.0,Champion II Division 4,1405.0,0.0,0.0,1.0,0.0,144.0,15.941444,47.45046,1,Anchor
+3v3,3,epic:cf6654d110a3439b969ed47db11daad5,Arxh13,public,USW,17.0,2.0,Champion II Division 2,1315.0,1.4285714285714286,1.0,1.0,2.5714285714285716,407.7142857142857,21.059063428571427,45.98864914285714,7,Anchor
+3v3,3,epic:dacf61a3a5c8453189ab40c7edf3c646,Freakdiv,public,EU,13.0,3.0,Diamond I Division 3,975.0,2.0,0.0,0.0,2.0,354.0,13.167124,63.009754,1,Striker
+3v3,3,epic:e09ea7166e664b1ba932b9b8dcd7f160,FS Hieu,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,0.0,1.0,3.0,349.0,26.182276,46.06784,1,Striker
+3v3,3,epic:e1eb65755b4f48239b77f6113269114b,Poshmast,public,USE,8.0,3.0,Gold II Division 3,596.0,1.0,0.0,0.0,2.0,158.0,18.613276,45.08166,1,Striker
+3v3,3,epic:ea22b6fd1b324d9891fc8ea0fd5584a0,tizia_no,public,EU,14.0,2.0,Diamond II Division 2,1035.0,0.0,1.0,0.0,0.0,122.0,20.161203,53.1584,1,Anchor
+3v3,3,epic:ee644c015d634f5ba0ffe6d927f38895,zwozi,public,USW,18.0,1.0,Champion III Division 1,1435.0,0.0,0.0,3.0,5.0,452.0,26.540285,41.47025,1,Anchor
+3v3,3,epic:ef0e7b279c014875bb01f9084e3a5e00,bluntdean,public,USE,17.0,2.0,Champion II Division 2,1345.0,1.0,0.0,1.0,4.0,377.0,22.752213,46.60377,1,Striker
+3v3,3,epic:f11b532fdc694eeeac57486831e6ce03,IEneasI,public,EU,8.0,3.0,Gold II Division 3,596.0,0.0,0.0,0.0,2.0,84.0,20.360575,44.57525,1,Anchor
+3v3,3,epic:f18f7a347c384afa92f1de64160f1b8c,Elkuikii,public,USE,6.0,4.0,Silver III Division 4,494.0,1.0,1.0,0.0,3.0,258.0,18.871296,50.467316,1,Anchor
+3v3,3,epic:f22bc6f24bbd4ffc8aff3d28a19f6586,OMAR ALMANILY,public,EU,14.0,2.0,Diamond II Division 2,1035.0,1.0,0.0,0.0,5.0,288.0,24.892765,44.00534,1,Striker
+3v3,3,epic:f2b2ea3b38234605a9658f05fa4f2141,mooom2517,public,USW,18.0,2.0,Champion III Division 2,1465.0,0.0,1.0,1.0,2.0,274.0,20.913296,47.20637,1,Anchor
+3v3,3,epic:f44a3f61f8424f5a9d1e31c406557f30,The_Beast7120,public,USC,18.0,4.0,Champion III Division 4,1525.0,0.0,0.0,2.0,1.0,276.0,20.153069,47.585457,1,Anchor
+3v3,3,epic:f85fdb3b8954443e90d87e3764712edc,Hank Williams XI,public,USE,6.0,3.0,Silver III Division 3,476.0,0.0,0.0,0.0,1.0,104.0,24.528122,43.11233,1,Anchor
+3v3,3,epic:f86b0b7c71c147c48eba7c7f84cd1244,S1mpl3y0,public,USE,17.0,3.0,Champion II Division 3,1375.0,2.0,0.0,2.0,4.0,564.0,23.417038,52.715828,1,Striker
+3v3,3,epic:ffef8c6df2ae40bca9c91a0cdaa97d81,ydnmd,public,USE,15.0,3.0,Diamond III Division 3,1135.0,3.0,0.0,2.0,6.0,574.0,26.981821,45.17994,1,Striker
+3v3,3,ps4:Aguilfoyle,Aguilfoyle,public,USE,9.0,2.0,Gold III Division 2,638.0,3.0,0.0,1.0,4.0,558.0,21.6875,42.486416,1,Striker
+3v3,3,ps4:Andrer_glz,Andrer_glz,public,USC,9.0,2.0,Gold III Division 2,638.0,1.0,1.0,0.0,3.0,248.0,15.021077,55.079987,1,Anchor
+3v3,3,ps4:BANDIT420-_-,BANDIT420-_-,public,USC,7.0,3.0,Gold I Division 3,536.0,0.0,0.0,0.0,1.0,136.0,18.628832,52.321056,1,Anchor
+3v3,3,ps4:BigUnc18,BigUnc18,public,USE,9.0,2.0,Gold III Division 2,638.0,0.0,1.0,0.0,1.0,192.0,24.790735,50.599884,1,Anchor
+3v3,3,ps4:CHARLYJCBP,CHARLYJCBP,public,USC,9.0,3.0,Gold III Division 3,656.0,2.0,0.0,1.0,4.0,408.0,14.318026,59.671772,1,Striker
+3v3,3,ps4:Caddy_Daddy2,Caddy_Daddy2,public,USC,8.0,1.0,Gold II Division 1,560.0,0.0,0.0,0.0,3.0,104.0,33.363407,36.01671,1,Playmaker
+3v3,3,ps4:Chrxnic_LG,Chrxnic_LG,public,USE,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,0.0,0.0,82.0,22.077604,53.054184,1,Anchor
+3v3,3,ps4:Danniel_gl_14,Danniel_gl_14,public,USC,9.0,3.0,Gold III Division 3,656.0,2.0,0.0,2.0,3.0,508.0,23.14315,45.12577,1,Striker
+3v3,3,ps4:DrPlatypus91,DrPlatypus91,public,USE,8.0,3.0,Gold II Division 3,596.0,0.0,0.0,1.0,0.0,120.0,17.627716,52.01327,1,Anchor
+3v3,3,ps4:ESB_Legend,ESB_Legend,public,USW,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,1.0,0.0,82.0,7.14641,75.26391,1,Anchor
+3v3,3,ps4:Elmanquito120_YT,Elmanquito120_YT,public,USE,6.0,1.0,Silver III Division 1,440.0,1.0,0.0,1.0,1.0,254.0,21.506784,54.71119,1,Striker
+3v3,3,ps4:Ggkiler56,Ggkiler56,public,USW,9.0,2.0,Gold III Division 2,638.0,0.0,0.0,2.0,0.0,380.0,17.362425,61.309155,1,Anchor
+3v3,3,ps4:Greek_Hunter_S,Greek_Hunter_S,public,EU,12.0,2.0,Platinum III Division 2,875.0,0.0,0.0,1.0,1.0,219.0,28.905947,38.385952,1,Playmaker
+3v3,3,ps4:Hector_AV11,Hector_AV11,public,USC,9.0,3.0,Gold III Division 3,656.0,0.0,2.0,0.0,0.0,192.0,14.713346,55.03401,1,Anchor
+3v3,3,ps4:Iroh_Gaara,Iroh_Gaara,public,USE,6.0,3.0,Silver III Division 3,476.0,3.0,0.0,2.0,4.0,570.0,24.247229,51.01668,1,Striker
+3v3,3,ps4:Ironweb_12,Ironweb_12,public,USE,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,0.0,0.0,74.0,11.645717,50.18372,1,Anchor
+3v3,3,ps4:Klumpy978,Klumpy978,public,USE,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,0.0,0.0,4.0,8.378916,37.18299,1,Playmaker
+3v3,3,ps4:LawsonRoyalty,LawsonRoyalty,public,USE,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,0.0,1.0,222.0,15.462648,57.365845,1,Striker
+3v3,3,ps4:LiShezaar,LiShezaar,public,ASM,9.0,4.0,Gold III Division 4,674.0,1.0,0.0,1.0,2.0,315.0,10.943921,54.701477,1,Striker
+3v3,3,ps4:LordZogan,LordZogan,public,EU,8.0,3.0,Gold II Division 3,596.0,0.0,0.0,0.0,0.0,130.0,28.462347,43.103943,1,Anchor
+3v3,3,ps4:NAW_Glitch,NAW_Glitch,public,USW,14.0,4.0,Diamond II Division 4,1075.0,0.0,0.0,0.0,0.0,74.0,20.80172,44.784916,1,Anchor
+3v3,3,ps4:OBrakkaO,OBrakkaO,public,SAM,14.0,3.0,Diamond II Division 3,1055.0,3.0,0.0,1.0,4.0,590.0,16.935823,58.386868,1,Striker
+3v3,3,ps4:Ow3N_W22,Ow3N_W22,public,EU,14.0,1.0,Diamond II Division 1,1015.0,0.0,0.0,4.0,1.0,389.0,14.57723,58.635155,1,Anchor
+3v3,3,ps4:P4nDA-_-Eyes_YT,P4nDA-_-Eyes_YT,public,USE,6.0,3.0,Silver III Division 3,476.0,0.0,1.0,1.0,3.0,300.0,17.255424,58.00321,1,Anchor
+3v3,3,ps4:SeanOC96,SeanOC96,public,EU,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,0.0,3.0,178.0,20.554325,47.557568,1,Anchor
+3v3,3,ps4:Shutupnoobs1790,***************,public,USE,9.0,2.0,Gold III Division 2,638.0,0.0,0.0,2.0,1.0,257.0,16.057747,58.526386,1,Anchor
+3v3,3,ps4:Steven_Nadz,Steven_Nadz,public,USC,7.0,2.0,Gold I Division 2,518.0,2.0,0.0,0.0,3.0,336.0,33.432343,30.759106,1,Striker
+3v3,3,ps4:TDW_Beernardi,TDW_Beernardi,public,SAM,13.0,1.0,Diamond I Division 1,935.0,0.0,0.0,1.0,2.0,190.0,25.792906,45.480804,1,Anchor
+3v3,3,ps4:TDW_Pedropac,TDW_Pedropac,public,SAM,14.0,4.0,Diamond II Division 4,1075.0,1.0,0.0,0.0,4.0,282.0,14.864539,67.36559,1,Striker
+3v3,3,ps4:Th3best-QB7,Th3best-QB7,public,USE,6.0,1.0,Silver III Division 1,440.0,1.0,2.0,0.0,3.0,302.0,18.070919,56.007374,1,Anchor
+3v3,3,ps4:W3LveUncl3RuKs,W3LveUncl3RuKs,public,USE,9.0,2.0,Gold III Division 2,638.0,1.0,1.0,2.0,2.0,459.0,21.259756,51.56645,1,Anchor
+3v3,3,ps4:Winston0182,Winston0182,public,USE,15.0,3.0,Diamond III Division 3,1135.0,1.0,0.0,2.0,1.0,335.0,22.607561,51.811398,1,Striker
+3v3,3,ps4:X-Super-Reyes-X,X-Super-Reyes-X,public,USE,8.0,4.0,Gold II Division 4,614.0,0.0,1.0,1.0,3.0,248.0,22.924543,44.467087,1,Anchor
+3v3,3,ps4:alegmarsh,alegmarsh,public,EU,16.0,3.0,Champion I Division 3,1255.0,0.0,1.0,2.0,2.0,300.0,22.647264,49.259323,1,Anchor
+3v3,3,ps4:amplitude-VOLV,amplitude-VOLV,public,EU,12.0,3.0,Platinum III Division 3,895.0,1.0,0.0,1.0,1.0,311.0,10.797084,61.53203,1,Striker
+3v3,3,ps4:axel-vega15,SourShovel122,public,USE,5.0,4.0,Silver II Division 4,434.0,0.0,1.0,0.0,1.0,148.0,17.967281,58.613125,1,Anchor
+3v3,3,ps4:bauer_time,bauer_time,public,USE,7.0,3.0,Gold I Division 3,536.0,0.0,1.0,0.0,2.0,156.0,7.8395915,79.12218,1,Anchor
+3v3,3,ps4:blacknikonian,blacknikonian,public,USE,6.0,2.0,Silver III Division 2,458.0,0.0,1.0,0.0,0.0,120.0,18.107126,43.23517,1,Anchor
+3v3,3,ps4:chuyelcrackup,chuyelcrackup,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,1.0,1.0,122.0,15.457166,62.746754,1,Anchor
+3v3,3,ps4:detindo,detindo,public,ASM,14.0,4.0,Diamond II Division 4,1075.0,1.0,1.0,2.0,1.0,443.0,22.628822,49.099163,1,Anchor
+3v3,3,ps4:dorado-fortacho1,dorado-fortacho1,public,USE,9.0,1.0,Gold III Division 1,620.0,1.0,0.0,0.0,1.0,218.0,19.787079,51.737133,1,Striker
+3v3,3,ps4:indexxy--,indexxy--,public,USW,16.0,3.0,Champion I Division 3,1255.0,0.0,2.0,2.0,2.0,386.0,20.16877,45.523666,1,Anchor
+3v3,3,ps4:itsTurkishTank,itsTurkishTank,public,EU,16.0,3.0,Champion I Division 3,1255.0,0.0,0.0,3.0,3.0,405.0,17.99924,55.51274,1,Anchor
+3v3,3,ps4:jcjuegos_,jcjuegos_,public,USW,17.0,1.0,Champion II Division 1,1315.0,1.0,0.0,0.0,1.0,154.0,23.93668,42.97491,1,Striker
+3v3,3,ps4:jota_gg456,jota_gg456,public,USE,6.0,3.0,Silver III Division 3,476.0,0.0,0.0,0.0,0.0,40.0,11.805179,61.83515,1,Anchor
+3v3,3,ps4:killshOT330,killshOT330,public,USW,17.0,3.0,Champion II Division 3,1375.0,0.0,0.0,2.0,0.0,252.0,16.622435,55.314987,1,Anchor
+3v3,3,ps4:kyle_barbarian,kyle_barbarian,public,USE,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,0.0,1.0,78.0,19.040081,55.71573,1,Anchor
+3v3,3,ps4:lcs_pereira26,lcs_pereira26,public,SAM,13.0,2.0,Diamond I Division 2,955.0,0.0,0.0,1.0,1.0,202.0,23.710533,46.36967,1,Anchor
+3v3,3,ps4:lil_Joker759,lil_Joker759,public,USE,8.0,2.0,Gold II Division 2,578.0,1.0,0.0,1.0,2.0,259.0,18.255709,55.150684,1,Striker
+3v3,3,ps4:lord_figueroa66,lord_figueroa66,public,USW,9.0,3.0,Gold III Division 3,656.0,0.0,0.0,0.0,1.0,98.0,24.338104,54.025208,1,Anchor
+3v3,3,ps4:lupine-groat67,lupine-groat67,public,USE,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,1.0,4.0,206.0,30.406652,46.962963,1,Anchor
+3v3,3,ps4:maks152,maks152,public,EU,13.0,1.0,Diamond I Division 1,935.0,1.0,0.0,0.0,4.0,304.0,30.236696,41.38399,1,Striker
+3v3,3,ps4:mckellenstien,mckellenstien,public,USE,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,1.0,1.0,126.0,22.29301,42.944912,1,Anchor
+3v3,3,ps4:motorola666,motorola666,public,SAM,13.0,3.0,Diamond I Division 3,975.0,0.0,2.0,0.0,1.0,254.0,12.439156,57.331287,1,Anchor
+3v3,3,ps4:mozart08007,mozart08007,public,USW,6.0,2.0,Silver III Division 2,458.0,0.0,0.0,2.0,1.0,176.0,20.601185,58.22749,1,Anchor
+3v3,3,ps4:numba1sinna,numba1sinna,public,USW,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,2.0,1.0,458.0,11.68001,70.77496,1,Striker
+3v3,3,ps4:oleblue126,oleblue126,public,USE,8.0,2.0,Gold II Division 2,578.0,1.0,0.0,3.0,1.0,374.0,18.197035,56.805954,1,Striker
+3v3,3,ps4:pandamu15,pandamu15,public,USW,9.0,1.0,Gold III Division 1,620.0,0.0,0.0,1.0,0.0,293.0,31.497261,43.942226,1,Anchor
+3v3,3,ps4:pino_varonil39,pino_varonil39,public,USC,7.0,3.0,Gold I Division 3,536.0,0.0,1.0,0.0,0.0,178.0,31.243816,37.352066,1,Playmaker
+3v3,3,ps4:pithufho,pithufho,public,USE,6.0,3.0,Silver III Division 3,476.0,0.0,0.0,1.0,1.0,122.0,23.73264,51.638794,1,Anchor
+3v3,3,ps4:screbel-,screbel-,public,EU,14.0,4.0,Diamond II Division 4,1075.0,1.0,0.0,0.0,2.0,186.0,8.37117,52.957993,1,Striker
+3v3,3,ps4:sir_chuck_32,sir_chuck_32,public,USE,5.0,4.0,Silver II Division 4,434.0,0.0,1.0,0.0,1.0,146.0,28.5803,54.91065,1,Anchor
+3v3,3,ps4:steph150194rscl,steph150194rscl,public,EU,14.0,2.0,Diamond II Division 2,1035.0,1.0,1.0,1.0,2.0,347.0,24.84439,46.976,1,Anchor
+3v3,3,ps4:tHaT1GuY024,tHaT1GuY024,public,USE,6.0,3.0,Silver III Division 3,476.0,0.0,2.0,0.0,1.0,200.0,19.643764,53.021606,1,Anchor
+3v3,3,ps4:that_person123,that_person123,public,USW,15.0,3.0,Diamond III Division 3,1135.0,3.0,0.0,0.0,4.0,451.0,26.679962,39.015583,1,Striker
+3v3,3,ps4:tr4pneyy,tr4pneyy,public,USC,9.0,3.0,Gold III Division 3,656.0,2.0,0.0,1.0,2.0,342.0,23.809261,45.80224,1,Striker
+3v3,3,ps4:xSkaterj69x,xSkaterj69x,public,USE,9.0,1.0,Gold III Division 1,620.0,1.0,1.0,0.0,2.0,268.0,17.486494,55.67875,1,Anchor
+3v3,3,ps4:xSpecticjay,xSpecticjay,public,USE,7.0,1.0,Gold I Division 1,500.0,0.0,0.0,1.0,2.0,154.0,23.059002,50.190872,1,Anchor
+3v3,3,ps4:xazikor,xazikor,public,USW,9.0,2.0,Gold III Division 2,638.0,4.0,1.0,0.0,5.0,673.0,28.171522,36.959126,1,Striker
+3v3,3,ps4:ycucxyucx,ycucxyucx,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,1.0,0.0,2.0,338.0,33.559895,34.092422,1,Playmaker
+3v3,3,ps4:you-love-it4,you-love-it4,public,EU,12.0,2.0,Platinum III Division 2,875.0,0.0,0.0,1.0,2.0,166.0,24.403645,43.21541,1,Anchor
+3v3,3,ps4:youssefelgarawan,youssefelgarawan,public,USE,8.0,3.0,Gold II Division 3,596.0,0.0,1.0,2.0,3.0,283.0,19.997183,46.725838,1,Anchor
+3v3,3,ps4:yplilSS5,yplilSS5,public,USE,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,0.0,0.0,90.0,12.91223,57.51745,1,Anchor
+3v3,3,steam:76561197967164295,Now_FOCUS (no chat),public,USC,18.0,4.0,Champion III Division 4,1525.0,0.0,0.0,1.0,1.0,182.0,23.649052,43.90427,1,Anchor
+3v3,3,steam:76561197967520535,Miss Cleo (CALL ME NOW FOR YOUR,public,USC,17.0,3.0,Champion II Division 3,1375.0,0.0,1.0,1.0,5.0,244.0,21.202625,42.001568,1,Anchor
+3v3,3,steam:76561197980918146,JustTopher,public,EU,13.0,4.0,Diamond I Division 4,995.0,0.0,0.0,1.0,1.0,160.0,24.542187,46.11917,1,Anchor
+3v3,3,steam:76561198005121206,Carry Me Daddy,public,EU,12.0,3.0,Platinum III Division 3,895.0,2.0,0.0,1.0,3.0,414.0,19.369972,49.2236,1,Striker
+3v3,3,steam:76561198011490435,fleezus,public,USW,17.0,4.0,Champion II Division 4,1405.0,1.0,0.0,1.0,1.0,292.0,22.804066,48.944126,1,Striker
+3v3,3,steam:76561198019429115,Ryo,public,EU,13.0,3.0,Diamond I Division 3,975.0,0.0,0.0,0.0,0.0,146.0,20.77817,43.08031,1,Anchor
+3v3,3,steam:76561198026362402,ttv.CanadYann,public,USC,19.0,2.0,Grand Champion I Division 2,1585.0,1.0,0.0,2.0,5.0,364.0,15.907182,54.361366,1,Striker
+3v3,3,steam:76561198034629979,Thunderbolt,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,1.0,0.0,2.0,274.0,25.336092,32.844475,1,Playmaker
+3v3,3,steam:76561198034823538,wigshaker,public,USW,9.0,3.0,Gold III Division 2,648.8,0.4,0.6,0.0,1.2,200.0,26.118967599999998,45.908419,5,Anchor
+3v3,3,steam:76561198040320423,duhhbzz,public,USC,7.0,3.0,Gold I Division 3,536.0,0.0,0.0,1.0,1.0,146.0,10.886127,57.16052,1,Anchor
+3v3,3,steam:76561198043330711,Shooter McShoots,public,USC,14.0,1.0,Diamond II Division 1,1015.0,0.0,1.0,0.0,1.0,192.0,25.377419,43.419468,1,Anchor
+3v3,3,steam:76561198043730206,Fhqwhgads,public,USE,8.0,4.0,Gold II Division 4,614.0,2.0,0.0,1.0,4.0,390.0,16.57102,62.35068,1,Striker
+3v3,3,steam:76561198044413491,m0O:,public,USW,18.0,1.0,Champion III Division 1,1435.0,1.0,0.0,0.0,2.0,224.0,22.643534,46.46813,1,Striker
+3v3,3,steam:76561198049665972,Dankey,public,USW,16.0,3.0,Champion I Division 3,1255.0,2.0,0.0,1.0,3.0,376.0,23.227358,47.368423,1,Striker
+3v3,3,steam:76561198058880572,melk.,public,USC,14.0,4.0,Diamond II Division 4,1075.0,1.0,1.0,0.0,4.0,272.0,26.88209,43.157177,1,Anchor
+3v3,3,steam:76561198059012759,Yellow_BananaBread,public,USW,16.0,4.0,Champion I Division 4,1285.0,1.0,0.0,2.0,3.0,398.0,20.366314,50.66472,1,Striker
+3v3,3,steam:76561198059925987,Simplicity,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,0.0,1.0,3.0,405.0,28.194843,38.506702,1,Striker
+3v3,3,steam:76561198067673033,Charizard,public,USW,17.0,1.0,Champion II Division 1,1315.0,0.0,3.0,0.0,2.0,239.0,21.44365,51.64928,1,Anchor
+3v3,3,steam:76561198077425518,Yonni,public,USC,18.5,2.5,Champion III Division 4,1540.0,0.5,0.0,0.5,2.5,165.0,20.2077955,44.6604265,2,Striker
+3v3,3,steam:76561198079416985,Peton,public,EU,17.0,3.0,Champion II Division 3,1375.0,0.0,1.0,0.0,4.0,260.0,33.696823,31.58859,1,Playmaker
+3v3,3,steam:76561198085381535,Dazi,public,EU,17.0,3.0,Champion II Division 3,1375.0,1.0,0.0,4.0,1.0,543.0,13.283556,65.04601,1,Striker
+3v3,3,steam:76561198085471609,mamapapa,public,USE,7.0,4.0,Gold I Division 4,554.0,1.0,1.0,0.0,1.0,279.0,20.272688,49.701836,1,Anchor
+3v3,3,steam:76561198093172473,Yanicuh,public,USW,16.0,4.0,Champion I Division 4,1285.0,0.0,1.0,1.0,1.0,280.0,22.88544,46.94763,1,Anchor
+3v3,3,steam:76561198101105488,Afreekz,public,USC,18.0,2.0,Champion III Division 2,1465.0,0.0,0.0,2.0,3.0,260.0,24.870792,45.344223,1,Anchor
+3v3,3,steam:76561198103091841,getdrty,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,0.0,0.0,3.0,274.0,26.700626,46.33096,1,Striker
+3v3,3,steam:76561198107867138,Bavaip,public,EU,12.0,3.0,Platinum III Division 3,895.0,0.0,0.0,2.0,1.0,274.0,16.415213,56.721107,1,Anchor
+3v3,3,steam:76561198119302460,Professor_Spicy,public,USW,15.0,3.0,Diamond III Division 3,1135.0,0.5,0.5,0.5,1.5,227.0,16.70517625,58.3519235,2,Anchor
+3v3,3,steam:76561198127212043,KMO-XG,public,USC,19.0,2.0,Grand Champion I Division 2,1585.0,1.0,0.0,3.0,2.0,343.0,20.20733,49.394096,1,Striker
+3v3,3,steam:76561198129444807,Javier,public,USE,9.0,2.0,Gold III Division 2,638.0,2.0,0.0,3.0,2.0,522.0,18.528812,59.2644,1,Striker
+3v3,3,steam:76561198132955363,Moose,public,USW,17.0,4.0,Champion II Division 4,1425.0,0.6666666666666666,0.3333333333333333,0.3333333333333333,2.0,268.6666666666667,18.546710333333333,50.776433999999995,3,Anchor
+3v3,3,steam:76561198151540480,J.,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,2.0,1.0,194.0,16.30192,58.667046,1,Anchor
+3v3,3,steam:76561198162762798,nechay,public,EU,13.0,3.0,Diamond I Division 3,975.0,0.0,1.0,1.0,1.0,264.0,20.00461,48.821297,1,Anchor
+3v3,3,steam:76561198174213367,bwannd,public,USW,17.0,1.0,Champion II Division 1,1315.0,0.0,1.0,2.0,0.0,301.0,21.746786,56.847385,1,Anchor
+3v3,3,steam:76561198198937147,AnDr3s_Pr0,public,USW,9.0,3.0,Gold III Division 3,656.0,1.0,2.0,0.0,4.0,356.0,27.796352,38.469776,1,Playmaker
+3v3,3,steam:76561198250018214,Rat,public,USW,16.0,3.0,Champion I Division 3,1255.0,2.0,1.0,2.0,4.0,565.0,23.967386,48.023754,1,Striker
+3v3,3,steam:76561198259447791,  ,public,USW,17.0,1.0,Champion II Division 1,1315.0,0.0,1.0,3.0,2.0,400.0,18.718529,50.178143,1,Anchor
+3v3,3,steam:76561198261480829,ti-weik,public,EU,16.0,3.0,Champion I Division 3,1255.0,1.0,0.0,1.0,1.0,307.0,22.403364,43.60008,1,Striker
+3v3,3,steam:76561198271116554,~Tom~,public,EU,16.0,2.0,Champion I Division 2,1225.0,0.0,1.0,1.0,1.0,319.0,7.1690636,64.47719,1,Anchor
+3v3,3,steam:76561198271777501,wintrysphere,public,ASM,14.0,3.0,Diamond II Division 3,1055.0,3.0,1.0,4.0,3.0,790.0,26.226301,44.6649,1,Striker
+3v3,3,steam:76561198282968852,MASV,public,USW,16.0,3.0,Champion I Division 3,1255.0,2.0,0.0,0.0,3.0,328.0,19.861122,47.888683,1,Striker
+3v3,3,steam:76561198341621899,makora,public,EU,17.0,3.0,Champion II Division 3,1375.0,1.0,0.0,0.0,6.0,254.0,33.472565,32.78698,1,Striker
+3v3,3,steam:76561198346755138,R\]R\,public,EU,17.0,3.0,Champion II Division 3,1375.0,1.0,1.0,0.0,5.0,367.0,40.649155,26.218983,1,Striker
+3v3,3,steam:76561198354628043,LunarLift,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,1.0,1.0,2.0,242.0,32.72877,34.66268,1,Playmaker
+3v3,3,steam:76561198837351830,Windy,public,USW,17.0,2.0,Champion II Division 2,1345.0,0.0,0.0,0.0,2.0,190.0,25.304869,41.288357,1,Playmaker
+3v3,3,steam:76561198841096308,rage10b,public,USE,9.0,3.0,Gold III Division 3,656.0,1.0,0.0,0.0,1.0,182.0,37.31505,26.980742,1,Striker
+3v3,3,steam:76561198843557369,vrsk10692,public,ASM,9.0,2.0,Gold III Division 2,638.0,1.0,0.0,0.0,2.0,198.0,24.391499,45.203037,1,Striker
+3v3,3,steam:76561198879113959,HammeredWharf,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,1.0,2.0,2.0,364.0,24.530706,47.459442,1,Anchor
+3v3,3,steam:76561198880341118,Gavo,public,USE,17.0,3.0,Champion II Division 3,1375.0,0.0,0.0,0.0,3.0,262.0,15.497084,54.196068,1,Anchor
+3v3,3,steam:76561198886975392,All of Garden,public,USW,17.0,2.0,Champion II Division 2,1345.0,1.0,1.0,1.0,4.0,340.0,36.56572,31.726364,1,Striker
+3v3,3,steam:76561198934578104,ZENITH,public,USW,18.0,1.0,Champion III Division 1,1435.0,3.0,0.0,0.0,5.0,499.0,26.782404,43.23384,1,Striker
+3v3,3,steam:76561198986736590,Zach Nichols,public,USE,8.0,3.0,Gold II Division 3,596.0,0.0,1.0,3.0,2.0,392.0,13.688615,62.71838,1,Anchor
+3v3,3,steam:76561199017121891,pr0d,public,USC,18.0,4.0,Champion III Division 4,1525.0,1.0,0.0,3.0,2.0,435.0,23.065506,47.493393,1,Striker
+3v3,3,steam:76561199067026121,Binley,public,USE,17.0,3.0,Champion II Division 3,1375.0,0.0,3.0,3.0,3.0,610.0,26.383778,43.892975,1,Anchor
+3v3,3,xbox:00ebe6dffc010900,Zevxsia,public,USW,16.0,4.0,Champion I Division 4,1285.0,2.0,0.0,3.0,3.0,579.0,21.304382,51.9296,1,Striker
+3v3,3,xbox:0c8ee97ff3010900,Exoticfire14,public,USW,9.0,3.0,Gold III Division 3,656.0,3.0,0.0,0.0,3.0,492.0,22.40097,51.094467,1,Striker
+3v3,3,xbox:1a9e912afa010900,bugalugs0331,public,USE,6.0,1.0,Silver III Division 1,440.0,2.0,1.0,2.0,1.0,448.0,20.86808,57.52953,1,Striker
+3v3,3,xbox:1ed544dffb010900,MiniatureBat8275,public,USW,9.0,2.0,Gold III Division 2,638.0,1.0,0.0,0.0,6.0,300.0,30.475948,44.96343,1,Striker
+3v3,3,xbox:21aecfc0fd010900,Svrvp,public,USW,18.0,2.0,Champion III Division 2,1465.0,0.0,3.0,0.0,0.0,305.0,18.754143,49.677696,1,Anchor
+3v3,3,xbox:26f12094fa010900,ZappyDragoon92,public,USE,6.0,1.0,Silver III Division 1,440.0,0.0,0.0,0.0,0.0,158.0,30.457287,43.80901,1,Anchor
+3v3,3,xbox:2d39ae0700000900,dixonfarnuff,public,USW,18.0,1.0,Champion III Division 1,1435.0,0.0,0.0,4.0,2.0,363.0,17.005188,63.538406,1,Anchor
+3v3,3,xbox:306fe10600000900,JOSEQM11,public,USW,17.0,3.0,Champion II Division 3,1375.0,1.0,0.0,1.0,1.0,254.0,18.516174,51.21393,1,Striker
+3v3,3,xbox:30b5c120fe010900,TwinkleToes5406,public,USW,17.0,1.0,Champion II Division 1,1315.0,0.0,0.0,1.0,4.0,280.0,27.029709,46.48923,1,Anchor
+3v3,3,xbox:41f54d41f3010900,Yeisonrendon664,public,USC,7.0,3.0,Gold I Division 3,536.0,0.0,0.0,0.0,0.0,36.0,17.7346,57.86904,1,Anchor
+3v3,3,xbox:4dbb2252ff010900,KAMIKAZEdidy,public,USE,8.0,3.0,Gold II Division 3,596.0,2.0,0.0,3.0,3.0,561.0,19.748396,51.147194,1,Striker
+3v3,3,xbox:65986515f5010900,ImpliedOcean702,public,USW,15.0,3.0,Diamond III Division 3,1135.0,0.0,0.0,0.0,1.0,100.0,23.86141,40.585728,1,Playmaker
+3v3,3,xbox:68077a51f4010900,Exendus,public,EU,12.0,2.0,Platinum III Division 2,875.0,1.0,1.0,0.0,2.0,354.0,28.296251,47.952816,1,Anchor
+3v3,3,xbox:6ce2450800000900,wee dazza,public,EU,8.0,3.0,Gold II Division 3,596.0,0.0,0.0,1.0,0.0,136.0,23.881926,41.812454,1,Playmaker
+3v3,3,xbox:846d8b77f1010900,ghr1072,public,USW,17.0,4.0,Champion II Division 4,1405.0,0.0,2.0,0.0,1.0,224.0,14.942462,49.453392,1,Anchor
+3v3,3,xbox:881af52ff2010900,Skyerakannie,public,USE,9.0,2.0,Gold III Division 2,638.0,1.0,0.0,0.0,2.0,198.0,16.096241,54.44812,1,Striker
+3v3,3,xbox:8c395430f2010900,Sigma X16383,public,USE,9.0,2.0,Gold III Division 2,638.0,0.0,0.0,0.0,2.0,88.0,25.50063,47.095432,1,Anchor
+3v3,3,xbox:8e68e97af7010900,T0bY123364,public,EU,11.0,2.0,Platinum II Division 2,795.0,0.0,1.0,1.0,2.0,180.0,18.360071,49.19113,1,Anchor
+3v3,3,xbox:8ee4cea8f8010900,AsmrOnePlay,public,USC,15.0,1.0,Diamond III Division 1,1095.0,0.0,0.0,0.0,0.0,126.0,17.90478,59.04965,1,Anchor
+3v3,3,xbox:8f3116e2f0010900,Kalashnik0va713,public,USE,8.0,3.0,Gold II Division 3,596.0,1.0,0.0,1.0,5.0,368.0,28.818995,44.781574,1,Striker
+3v3,3,xbox:9d96fdacf2010900,Demon1017544,public,USW,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,2.0,0.0,152.0,14.192321,56.410683,1,Anchor
+3v3,3,xbox:a0cea50ff5010900,CrG Jraeko,public,USW,17.0,2.0,Champion II Division 2,1345.0,2.0,0.0,1.0,2.0,411.0,23.027102,43.364967,1,Striker
+3v3,3,xbox:a1f3a40d00000900,ZaeeToven,public,USE,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,1.0,0.0,156.0,12.917077,58.65275,1,Anchor
+3v3,3,xbox:a819050800000900,TGFUxV1PER,public,USE,7.0,3.0,Gold I Division 3,536.0,1.0,3.0,0.0,2.0,373.0,21.92641,48.362656,1,Anchor
+3v3,3,xbox:a8814476ff010900,S3NSORY,public,USW,17.0,3.0,Champion II Division 3,1375.0,0.0,0.0,0.0,2.0,84.0,16.847143,54.845943,1,Anchor
+3v3,3,xbox:ad7d690a00000900,xlzNEMESISxlz,public,USE,8.0,3.0,Gold II Division 3,596.0,0.0,0.0,1.0,0.0,94.0,9.325212,59.69844,1,Anchor
+3v3,3,xbox:b4e6b4f5fb010900,CaesarSalad0,public,USE,15.0,3.0,Diamond III Division 3,1135.0,1.0,0.0,0.0,2.0,202.0,13.020052,55.147713,1,Striker
+3v3,3,xbox:b84b7886fd010900,HyDrO Vexz,public,USW,15.0,2.0,Diamond III Division 2,1115.0,0.0,2.0,4.0,0.0,427.0,17.039818,54.593925,1,Anchor
+3v3,3,xbox:b9d8eff0f3010900,Joelnoob363,public,USE,7.0,3.0,Gold I Division 3,536.0,0.0,0.0,0.0,0.0,88.0,25.270218,50.00283,1,Anchor
+3v3,3,xbox:bb474d48fa010900,lllRynxzlll,public,USE,7.0,1.0,Gold I Division 1,500.0,1.0,2.0,1.0,1.0,330.0,23.51885,47.191216,1,Anchor
+3v3,3,xbox:c230bbe2f3010900,FRANKBLOCKCU,public,USE,5.0,1.0,Silver II Division 1,380.0,0.0,0.0,0.0,2.0,100.0,24.3566,45.133793,1,Anchor
+3v3,3,xbox:c70a4b0400000900,niku26,public,EU,11.0,4.0,Platinum II Division 4,835.0,0.0,0.0,1.0,1.0,134.0,25.887104,41.256645,1,Playmaker
+3v3,3,xbox:c7564c24fb010900,RiotApolloYT,public,USE,9.0,1.0,Gold III Division 1,620.0,1.0,0.0,0.0,2.0,270.0,24.864935,50.311295,1,Striker
+3v3,3,xbox:d0e2f30b00000900,phsycol clown 1,public,USE,9.0,3.0,Gold III Division 3,656.0,1.0,1.0,1.0,1.0,344.0,14.151677,53.843903,1,Anchor
+3v3,3,xbox:d1fc5c0400000900,Mlkn,public,USE,7.0,3.0,Gold I Division 3,536.0,4.0,0.0,0.0,5.0,773.0,26.416931,44.190506,1,Striker
+3v3,3,xbox:db9c7cc5577c0900,EBAY 93,public,USW,9.0,2.0,Gold III Division 2,638.0,0.0,1.0,0.0,1.0,178.0,29.752558,40.059593,1,Playmaker
+3v3,3,xbox:dd4ceaaaf7010900,***********,public,USE,8.0,3.0,Gold II Division 3,596.0,1.0,0.0,1.0,2.0,315.0,18.525972,55.103092,1,Striker
+3v3,3,xbox:e27d5fd1f5010900,xMTBxDarkRuFFy,public,EU,12.0,3.0,Platinum III Division 3,895.0,1.0,0.0,1.0,3.0,324.0,20.621445,51.068016,1,Striker
+3v3,3,xbox:e56032e3f3010900,Ziggy12320,public,USE,7.0,1.0,Gold I Division 1,500.0,0.0,0.0,1.0,1.0,120.0,21.581703,49.27108,1,Anchor
+3v3,3,xbox:e68865bdf8010900,Crackheadd810,public,USE,5.0,1.0,Silver II Division 1,380.0,1.0,0.0,1.0,1.0,264.0,18.307747,54.265743,1,Striker
+3v3,3,xbox:e6972812f6010900,popsreg12,public,USE,7.0,3.0,Gold I Division 3,536.0,2.0,0.0,0.0,2.0,296.0,14.044127,55.30615,1,Striker
+3v3,3,xbox:ecffea9af4010900,ADRIX1290ls,public,USE,7.0,2.0,Gold I Division 2,518.0,0.0,0.0,3.0,1.0,318.0,10.413008,70.82885,1,Anchor
+3v3,3,xbox:f92cfb52ff010900,PWRGOD21,public,USE,8.0,2.0,Gold II Division 2,578.0,2.0,0.0,1.0,3.0,404.0,14.881685,51.183163,1,Striker
+3v3,3,xbox:fa198d16fa010900,CrzyBread206,public,USE,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,3.0,1.0,351.0,22.803255,45.752514,1,Anchor
+3v3,3,xbox:fcbc04acfa010900,squintsG7,public,USW,16.0,3.0,Champion I Division 3,1255.0,0.0,0.0,1.0,1.0,134.0,15.598661,55.13758,1,Anchor
+3v3,3,xbox:fe038daefa010900,ShotsCascade,public,EU,8.0,2.0,Gold II Division 2,578.0,0.0,0.0,2.0,0.0,210.0,10.060065,68.7213,1,Anchor

@@ -1,0 +1,31 @@
+{
+  "mode": "1v1",
+  "N": 24,
+  "greedy": {
+    "cost": 174.36458333333334,
+    "mean_mmr_gap": 90.825,
+    "mean_lobby_spread": 90.825,
+    "mean_ping_ms": 25.833333333333332,
+    "playstyle_diversity_pct": 100.0,
+    "mean_wait_spread": 49.17499999999999,
+    "satisfaction_score": 31.27251605298446
+  },
+  "sa": {
+    "cost": 94.18541666666665,
+    "mean_mmr_gap": 41.15833333333333,
+    "mean_lobby_spread": 41.15833333333333,
+    "mean_ping_ms": 18.333333333333332,
+    "playstyle_diversity_pct": 100.0,
+    "mean_wait_spread": 56.458333333333336,
+    "satisfaction_score": 53.37099364467598
+  },
+  "ga": {
+    "cost": 94.18541666666665,
+    "mean_mmr_gap": 41.15833333333333,
+    "mean_lobby_spread": 41.15833333333333,
+    "mean_ping_ms": 18.333333333333332,
+    "playstyle_diversity_pct": 100.0,
+    "mean_wait_spread": 56.458333333333336,
+    "satisfaction_score": 53.37099364467598
+  }
+}

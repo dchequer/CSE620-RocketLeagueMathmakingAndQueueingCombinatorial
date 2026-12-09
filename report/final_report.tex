@@ -1,0 +1,520 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.55in,top=0.55in,bottom=0.6in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{titlesec}
+\usepackage{caption}
+
+\captionsetup{font=small,labelfont=bf}
+\titlespacing*{\section}{0pt}{6pt plus 2pt minus 1pt}{3pt plus 1pt minus 1pt}
+\titlespacing*{\subsection}{0pt}{4pt plus 1pt minus 1pt}{2pt plus 1pt minus 1pt}
+\setlist{nosep,leftmargin=12pt}
+
+\title{\vspace{-1.2cm}\textbf{Matchmaking \& Team Formation from a Player Queue:\\A Combinatorial Optimization Study on Rocket League}\vspace{-0.2cm}}
+\author{Diego Emilio Chequer Cabrera \\
+\small CSE 620 - Combinatorial Optimization \quad|\quad Fall 2026 \\
+\small \href{https://cardmaillouisville-my.sharepoint.com/:v:/r/personal/d0cheq01_louisville_edu/_layouts/15/stream.aspx?id=\%2Fpersonal\%2Fd0cheq01_louisville_edu\%2FDocuments\%2FUofL\%2FClasses\%2FFall\%202026\%20-\%20MEng\%205th\%2FCSE620-CMBTNL_OPZM_MDRN_HRST\%2FAssignments\%2Ffinal\%2FRecording\%202026-12-08\%20221801.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQq2O_ZiVzg8RIkYFKN2nKStEgUD3BzH1h2KiBskcMQtWts7lg}{Presentation Video} \quad|\quad \href{https://REPLACE_WITH_CODE_URL}{Source Code}}
+\date{}
+
+\begin{document}
+\maketitle
+\vspace{-0.5cm}
+
+\section{Introduction}
+Online competitive multiplayer games are a hidden real-time combinatorial optimization problem: 
+given $N$ players waiting in a matchmaking queue, split them into $M$ balanced $k$v$k$ matches (Team A vs.\ Team B) 
+that maximize competitive fairness and network quality while respecting constraints such as: 
+partied players, regions, playlists, and possibly more depending on the specific game. 
+
+\noindent Poorly balanced lobbies make for unfun games, frustration, and player churn.
+Commercial games' matchmaking systems are often a propietary black box that we take for granted, 
+and they may not always have the players' best interests in mind 
+(maximizing revenue, retention, or engagement instead of fairness and fun).
+
+\noindent For our implementation, we are going to chase a more transparent and rigorous approach to matchmaking 
+aimed for fairness and mathematical optimality.
+
+\noindent In this study, we collect real ranked Rocket League player and match telemetry from the Ballchasing API across 
+\textbf{1v1} ($k=1$), \textbf{2v2} ($k=2$), and \textbf{3v3} ($k=3$) playlists and compare four solvers: 
+\textbf{Greedy FIFO}, \textbf{Hill Climbing with Random Restarts (HC)}, \textbf{Simulated Annealing (SA)}, and a \textbf{Grouping Genetic Algorithm (GGA)}. 
+Table~\ref{tab:lit} summarizes related work.
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Literature survey of matchmaking and grouping algorithms.}
+\label{tab:lit}
+\begin{tabular}{@{}p{1.35cm}p{2.05cm}p{2.05cm}p{1.75cm}@{}}
+\toprule
+\textbf{Reference} & \textbf{Algorithm} & \textbf{Category} & \textbf{Complexity} \\
+\midrule
+Herbrich et al.\ (2006)~\cite{trueskill} & TrueSkill Bayesian Skill & Exact Bayesian / Greedy match & $O(N \log N)$ sort; pairwise \\
+Gong et al.\ (2020)~\cite{optmatch} & OptMatch (Arena Graph) & Approximate ML + Heuristic & $O(N^2)$ pair scoring \\
+Wang et al.\ (2024)~\cite{enmatch} & EnMatch (Neural Comb.\ Opt.) & Approx.\ RL / MIP Hybrid & NP-Hard (IP-style) \\
+Falkenauer (1998)~\cite{gga} & Grouping GA (GGA) & Approx.\ Population Metaheuristic & $O(G \cdot P \cdot M)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Optimization Problem}
+Let $\mathcal{P}=\{0,\dots,N-1\}$ denote $N$ queued players in a game mode with
+team size $k \in \{1,2,3\}$, where $N$ is divisible by $2k$,
+yielding $M = N/(2k)$ matches and $2M$ teams $\{T_0,T_1,\dots,T_{2M-1}\}$ 
+with Match $m=(T_{2m},T_{2m+1})$. 
+Each player $i$ has MMR $r_i \in \mathbb{R}^+$, region $\rho_i$, 
+derived playstyle $s_i \in \{\text{Striker},\text{Playmaker},\text{Anchor}\}$, 
+queue wait time $w_i \ge 0$, and optional duo party ID $\pi_i$.
+
+\textbf{Decision Variables:} Binary assignment $x_{i,t} \in \{0,1\}$ equal 
+to $1$ iff player $i$ is placed on team $t \in \{0,\dots,2M-1\}$.
+
+\textbf{Hard Constraints:}
+\begin{align}
+\sum_{t=0}^{2M-1} x_{i,t} &= 1 \quad \forall i \in \mathcal{P}, \qquad \sum_{i=0}^{N-1} x_{i,t} = k \quad \forall t, \\
+x_{i,t} &= x_{j,t} \quad \forall t, \; \forall (i,j) \text{ with } \pi_i = \pi_j \neq \text{null}.
+\end{align}
+
+\noindent Eq.~(1) enforces that each player is assigned to exactly 
+one team and each team has exactly $k$ players
+(Complete assignment and fixed roster size).
+
+\noindent Eq.~(2) enforces that duos are assigned to the same team (Party integrity).
+
+
+\textbf{Objective Function:} Minimize the mean per-match multi-objective cost across all $M$ matches:
+\begin{multline}
+\min \; C(X) = \frac{1}{M}\sum_{m=0}^{M-1} \Big( w_{\text{gap}}\Delta_m + w_{\text{spr}} S_m \\
++ w_{\text{ping}} L_m + w_{\text{sty}} D_m + w_{\text{wait}} W_m \Big),
+\end{multline}
+\begin{itemize}
+  \item \textbf{Team MMR Gap} ($\Delta_m = |\bar{r}_{A_m}-\bar{r}_{B_m}|$): 
+        absolute difference between the two teams' average skill ratings, 
+        ensuring an even, competitive match rather than a one-sided stomp.
+  \item \textbf{Lobby MMR Spread} ($S_m = \max_{i\in m} r_i - \min_{i\in m} r_i$): 
+        total skill range across all $2k$ players in match $m$, 
+        preventing wide skill gaps 
+        (e.g., pairing a top-ranked player with a much lower-ranked teammate to balance team averages).
+  \item \textbf{Extra Latency} ($L_m = \min_{h \in \mathcal{R}_m} \frac{1}{2k}\sum_{i\in m}\ell(\rho_i,h)$): 
+        mean extra ping (ms) above a same-region baseline when hosting on the best server region $h \in \mathcal{R}_m$
+        among the lobby's players ($0$ if all players share one region).
+  \item \textbf{Playstyle Penalty} ($D_m \in \{0,0.5,1\}$): 
+        for $k \ge 2$, penalizes mono-role rosters 
+        ($0$ if both teams have $\ge 2$ distinct playstyles, $0.5$ if one team is uniform, $1$ if both teams consist of a single playstyle).
+  \item \textbf{Wait-Time Spread} ($W_m = \max_{i\in m} w_i - \min_{i\in m} w_i$): 
+        difference (s) between the longest and shortest-waiting player in match $m$, 
+        promoting queue fairness so long-waiting players are prioritized over newly queued players.
+\end{itemize}
+We also report an intuitive \textbf{Match Experience Score} $\text{Sat}(X) = 100 \exp(-C(X)/150) \in (0,100]$, mapping mean cost onto a $0\text{--}100$ quality scale (higher is better).
+
+\newpage
+\section{Search Space}
+The most basic form of the problem is to partition a set of $N$ labeled players into $M$ unordered matches of two unordered $k$-player teams. 
+
+\noindent Without party constraints, partitioning $N$ labeled players into $M$ unordered matches of two unordered $k$-player teams yields:
+\begin{equation}
+|\Omega(N,k)| = \frac{N!}{(k!)^{2M} \cdot 2^M \cdot M!}.
+\end{equation}
+Even for modest queues, $|\Omega|$ explodes super-exponentially:
+\begin{itemize}
+\item \textbf{1v1 ($k=1$):} $N=24 \Rightarrow 3.16\times 10^{11}$; $N=60 \Rightarrow 1.88\times 10^{40}$.
+\item \textbf{2v2 ($k=2$):} $N=24 \Rightarrow 1.65\times 10^{13}$; $N=60 \Rightarrow 6.23\times 10^{46}$; $N=120 \Rightarrow 1.49\times 10^{114}$.
+\item \textbf{3v3 ($k=3$):} $N=24 \Rightarrow 5.55\times 10^{12}$; $N=60 \Rightarrow 3.74\times 10^{44}$; $N=120 \Rightarrow 5.83\times 10^{109}$.
+\end{itemize}
+With duo parties (or event trios when applicable), feasible matchups are more limited but still numerous; i.e., in 2v2, a duo occupies an entire team ($2$ slots).
+
+\section{Difficulties}
+\begin{enumerate}
+\item \textbf{Combinatorial Explosion:} Exhaustive enumeration (burte force) is impossible beyond $N \approx 14$.
+\item \textbf{Conflicting Objectives:} Minimizing MMR gap often pairs high-MMR players across distant regions (increasing ping) or mixes freshly queued players with long-waiters.
+\item \textbf{Hard Duo Bottlenecks:} Naive single-player swaps violate party integrity or team sizes. In 2v2/3v3 with many duos, hill climbing stalls in local optima where improving a duo's match requires coordinated multi-unit exchanges.
+\item \textbf{Crossover Disruption in GAs:} Standard permutation crossovers, such as OX1, can break up existing matches by rearranging players. Grouping-aware operators can preserve them.
+\end{enumerate}
+
+\section{Related Problems}
+Matchmaking team formation is related to several classical combinatorial optimization problems:
+% \begin{itemize}
+% \item \textbf{Balanced Multi-Way Number Partitioning / 3-Partition:} Assigning players with ratings $r_i$ into $2M$ equal-cardinality teams of size $k$ minimizing average team sums directly mirrors balanced multi-way partitioning.
+% \item \textbf{Bin Packing with Conflicts:} Packing solos ($size=1$) and duos ($size=2$) into $2M$ fixed-capacity bins of size $k$ mirrors capacity-constrained bin packing.
+% \item \textbf{Balanced $k$-way Graph Partitioning:} Minimizing intra-match latency and spread resembles minimum-cut balanced clustering.
+% \end{itemize}
+
+\begin{itemize}
+    \item \textbf{Balanced Number Partitioning:}
+    Dividing players into equal-sized teams while balancing their total ratings resembles multi-way number
+    partitioning. For teams of three, requiring equal team sums is closely related to 3-Partition.
+
+    \item \textbf{Capacity-Constrained Packing:}
+    Assigning solos and parties to fixed-size teams resembles packing items into bins with limited capacity. 
+    If certain players or parties cannot be placed together, the problem also resembles bin packing with conflicts.
+
+    \item \textbf{Balanced Graph Partitioning:}
+    Players can be represented as vertices in a weighted graph, with edge weights describing their compatibility or
+    pairwise costs. Forming equal-sized matches then resembles balanced graph partitioning or clustering.
+\end{itemize}
+
+\section{Optimization Methods}
+We evaluate four complementary algorithms:
+\begin{enumerate}
+\item \textbf{Greedy FIFO (Baseline):} 
+    Processes units in descending wait-time order, seeding each match with the longest-waiting player 
+    and greedily selecting the lowest incremental MMR+ping fit among remaining feasible units 
+    (with duo-capacity reservation). 
+    Fast ($O(N^2)$), but early matches claim ideal partners and leave poorly matched tail lobbies.
+\item \textbf{Hill Climbing with Random Restarts (HC):} 
+    Explores random feasible restarts using single unit swaps until hitting a stagnation limit ($600$ non-improving steps). 
+    Tests whether a pure greedy local landscape suffices.
+\item \textbf{Simulated Annealing (SA):} 
+    Uses the same unit-swap neighborhood but accepts uphill moves with probability $\exp(-\Delta C / T)$ 
+    under geometric cooling $T \leftarrow \alpha T$, escaping duo-induced local traps.
+\item \textbf{Grouping Genetic Algorithm (GGA)~\cite{gga}:} 
+    Adapts Falkenauer's GGA paradigm: each chromosome stores $M$ complete matches; crossover ranks matches from both parents by per-match cost, 
+    inherits disjoint high-quality matches, and repacks remaining units via a \emph{Duo-Reserved First-Fit} decoder, 
+    followed by valid-swap mutation.
+\end{enumerate}
+
+\section{Algorithms' Pseudocode}
+Algorithms~\ref{alg:greedy_sa}--\ref{alg:gga} detail Greedy FIFO, Hill Climbing with Random Restarts (same swap operator as SA, accepting only $\Delta < 0$ and restarting after $S_{\text{stag}}=600$ non-improving steps), Simulated Annealing, and Grouping GA. All solvers assume $N \bmod 2k = 0$ and at most $2M$ duo units.
+
+\begin{algorithm}[t]
+\scriptsize
+\caption{Duo-Safe Greedy FIFO \& Simulated Annealing}
+\label{alg:greedy_sa}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Queued units $\mathcal{U}$ (solos/duos), weights $w$, budget $B_{\text{eval}}$, $T_0$, $\alpha$
+\State \textbf{Output:} Valid $2M$ teams $X^*$ minimizing $C(X)$
+\Function{GreedyFIFO}{$\mathcal{U}, w$}
+  \State Sort $\mathcal{U}$ by descending $\max\_\text{wait}$; mark all units unplaced
+  \For{$m = 0 \dots M-1$}
+    \State Seed $T_{2m}$ with earliest unplaced unit; fill $T_{2m}, T_{2m+1}$ greedily choosing feasible $u \in \mathcal{U}$ minimizing $w_{\text{gap}}|\bar{r}_u-\bar{r}_m| + w_{\text{ping}}\ell(u,m) - 0.05 w_u$ while reserving capacity for remaining duos
+  \EndFor
+  \State \Return $X_{\text{greedy}}$
+\EndFunction
+\Function{SimulatedAnnealing}{$\mathcal{U}, w, B_{\text{eval}}, T_0, T_{\min}, \alpha$}
+  \State $X \gets \Call{DuoReservedDecode}{\text{rand\_perm}(\mathcal{U})}$; $X^* \gets X$; $T \gets T_0$
+  \State $S_{\text{epoch}} \gets \max(1, \lfloor (B_{\text{eval}}-1) / \lceil \ln(T_{\min}/T_0)/\ln\alpha \rceil \rfloor)$
+  \While{$\text{evals} < B_{\text{eval}}$}
+    \State Propose feasible swap $(t_1,t_2)$ (solo-solo, duo-duo, or duo-2solos)
+    \State $\Delta \gets C(X') - C(X)$; $\text{evals} \gets \text{evals} + 1$
+    \If{$\Delta \le 0$ \textbf{or} $\text{rand}(0,1) < \exp(-\Delta / T)$}
+      \State $X \gets X'$; \textbf{if} $C(X) < C(X^*)$ \textbf{then} $X^* \gets X$
+    \EndIf
+    \State Update $T \gets \max(\alpha T, T_{\min})$ every $S_{\text{epoch}}$ evaluations
+  \EndWhile
+  \State \Return $X^*$
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[t]
+\scriptsize
+\caption{Grouping Genetic Algorithm (GGA)}
+\label{alg:gga}
+\begin{algorithmic}[1]
+\State \textbf{Input:} Units $\mathcal{U}$, $P$ (pop.\ size), $P_c$, $P_m$, elitism $E$, tournament $k_t$, $B_{\text{eval}}$
+\State \textbf{Output:} Best valid partition $X^*$
+\State Initialize $P$ chromosomes via random unit permutations + Duo-Reserved First-Fit decoder; evaluate full fitness $C(X_i)$ and per-match costs $c_m(X_i)$
+\While{$\text{evals} < B_{\text{eval}}$}
+  \State Copy top-$E$ elite solutions directly to next generation
+  \While{$|\text{Pop}_{\text{next}}| < P$ \textbf{and} $\text{evals} < B_{\text{eval}}$}
+    \State Select $X_a, X_b$ via $k_t$-tournament selection ($k_t=3$)
+    \If{$\text{rand}(0,1) < P_c$}
+      \State Pool all $2M$ matches from $X_a, X_b$, add $\mathcal{N}(0,5)$ tie noise, sort ascending by $c_m$, greedily copy disjoint matches, and decode leftover units with Duo-Reserved First-Fit
+    \Else $\; X_{\text{child}} \gets X_a$
+    \EndIf
+    \If{$\text{rand}(0,1) < P_m$} apply 1--2 random valid unit swaps \EndIf
+    \State Evaluate $C(X_{\text{child}})$ and update $X^*$; $\text{evals} \gets \text{evals}+1$
+  \EndWhile
+\EndWhile
+\end{algorithmic}
+\end{algorithm}
+
+\section{Algorithms Relation to Existing Methods}
+Table~\ref{tab:class} classifies our algorithms under the course taxonomy: all four methods are \textbf{approximate} and perform \textbf{total evaluation} of complete partitions during search (while Greedy uses partial constructive scoring at each step).
+
+\begin{table}[h]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Taxonomy classification of the four implemented solvers.}
+\label{tab:class}
+\begin{tabular}{@{}p{1.6cm}p{1.8cm}p{1.2cm}p{2.7cm}@{}}
+\toprule
+\textbf{Method} & \textbf{Evaluation} & \textbf{Exact/App.} & \textbf{Heuristic Type} \\
+\midrule
+Greedy FIFO & Constructive / Partial & Approx. & Constructive Greedy \\
+Hill Climbing & Total & Approx. & Stochastic Local Search \\
+Sim.\ Annealing & Total & Approx. & Single-Trajectory Metaheuristic \\
+Grouping GA & Total & Approx. & Population Evolutionary Metaheuristic \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Complexity}
+Let $N$ be queued players, $U \le N$ be units, $M=N/(2k)$ be matches, and $B_{\text{eval}}$ be the evaluation budget. 
+Evaluating one full partition $C(X)$ scans each player and checks distinct regions per match in $O(N)$ time 
+(specifically $O(M \cdot k \cdot |\mathcal{R}_m|)$ with $|\mathcal{R}_m|\le 6$):
+\begin{itemize}
+\item \textbf{Greedy FIFO:} 
+    $M$ matches each scan up to $U$ remaining units $\Rightarrow O(U^2) = O(N^2)$ time, $O(N)$ space.
+\item \textbf{Hill Climbing \& SA:} 
+    Each step proposes a valid swap in $O(k)$ and evaluates $C(X)$ in $O(N)$, 
+    giving $O(B_{\text{eval}} \cdot N)$ time and $O(N)$ space.
+\item \textbf{Grouping GA:} 
+    Across $G \approx B_{\text{eval}}/P$ generations, each child performs GGA match sorting in $O(M \log M)$, 
+    leftover decoding in $O(U \cdot M)$, and fitness evaluation in $O(N)$, 
+    yielding $O(B_{\text{eval}} \cdot (N + M\log M + U M))$ time and $O(P \cdot N)$ space.
+\end{itemize}
+
+\section{Experimental Methodology}
+\textbf{Real-Life Dataset:} 
+    Using the Ballchasing API, we collected \textbf{218 real ranked Rocket League replays} mixing some of our own uploaded replays 
+    and public ranked games across Bronze~I to Supersonic Legend, yielding \textbf{559 unique players} (134 in 1v1, 163 in 2v2, 262 in 3v3) 
+    across 6 server regions (\texttt{USC}, \texttt{USE}, \texttt{USW}, \texttt{EU}, \texttt{SAM}, \texttt{OCE}). 
+    Rank tiers and divisions were mapped to approximate MMR, and player positioning/core telemetry 
+    (\texttt{goals}, \texttt{saves}, \texttt{assists}, \texttt{\% offensive/defensive third}) yielded discrete playstyles 
+    (\texttt{Striker}, \texttt{Playmaker}, \texttt{Anchor}). 
+    
+    \noindent Fig.~\ref{fig:eda} shows the empirical MMR distribution and confirms that $73.4\%$ ($160/218$) of real Rocket League matches maintain lobby MMR spreads $\le 30$.
+
+\textbf{Queue Instances \& Budget:} 
+We sample reproducible queue snapshots of $N \in \{24, 60, 120\}$ (divisible cleanly across 1v1, 2v2, and 3v3)
+with simulated exponential wait times ($5\text{--}240\text{s}$) and $25\%$ duo density in 2v2/3v3
+All metaheuristics share a strict budget of $B_{\text{eval}}=15{,}000$ evaluations. 
+
+\noindent Default weights are
+
+$(w_{\text{gap}}, w_{\text{spr}}, w_{\text{ping}}, w_{\text{sty}}, w_{\text{wait}}) = (1.0, 0.5, 1.0, 20.0, 0.25)$
+
+\noindent Default hyperparameters: 
+\begin{itemize}
+\item HC \texttt{stagnation=600}; 
+\item SA $T_0=60.0$, $T_{\min}=0.5$, $\alpha=0.985$; 
+\item GGA $P=40$, $P_c=0.85$, $P_m=0.25$, elitism $E=2$, tournament $k_t=3$.
+\end{itemize}
+
+\noindent Outlined experiments are:
+\begin{itemize}
+\item \textbf{Exp 1 (Main Benchmark):} 3 modes $\times$ 3 queue sizes $\times$ 10 seeds (90 instances).
+\item \textbf{Exp 2 (Hyperparameter Sweeps, $N=60$, 5 seeds):} GGA $P \in \{30,60\} \times P_c \in \{0.7,0.9\} \times P_m \in \{0.10,0.35\}$; SA $T_0 \in \{30,80,150\} \times \alpha \in \{0.95,0.99\}$.
+\item \textbf{Exp 3 (Constraints \& Trade-offs, $N=60$, 5 seeds):} Party density $\in \{0\%, 25\%, 45\%\}$ and 4 weight presets (\texttt{Balanced}, \texttt{Skill\_First}, \texttt{Network\_First}, \texttt{Fast\_Queue\_Wait}).
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../outputs/figures/fig1_real_data_eda.png}
+\caption{Real Ballchasing player MMR distribution (left) and empirical lobby MMR spread in 218 real matches (right).}
+\label{fig:eda}
+\end{figure}
+
+\section{Experimental Analysis}
+\textbf{Exp 1 --- Main Benchmark:} Table~\ref{tab:exp1} and Figs.~\ref{fig:exp1}--\ref{fig:conv} summarize mean results across 10 seeds. On $N=24$ and $N=60$, metaheuristics outperform Greedy FIFO across all three modes, reducing total cost by $29\%$ ($95.55$ vs.\ $135.31$ in 1v1 $N=24$), $38.6\%$ ($216.80$ vs.\ $352.97$ in 2v2 $N=24$), $32.7\%$ ($139.24$ vs.\ $206.94$ in 2v2 $N=60$), and $27.8\%$ ($224.94$ vs.\ $311.51$ in 3v3 $N=24$). Team MMR gaps drop dramatically (e.g., from $135.95$ to $39.02\text{--}45.52$ in 2v2 $N=24$, and from $35.01$ to $7.28$ in 3v3 $N=60$).
+
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\caption{Experiment 1 mean results (10 seeds per setting, $B_{\text{eval}}=15{,}000$).}
+\label{tab:exp1}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+\textbf{Mode} & \textbf{Method} & \textbf{Cost} & \textbf{Gap} & \textbf{Spread} & \textbf{Sat\%} & \textbf{Time(s)} \\
+\midrule
+1v1 ($N=24$) & Greedy FIFO & 135.31 & 69.61 & 69.61 & 41.1 & $<0.01$ \\
+ & HC / SA & \textbf{95.55} & 43.30 & 43.30 & \textbf{53.1} & 0.52 \\
+ & Grouping GA & 95.75 & 43.30 & 43.30 & 53.1 & 0.88 \\
+\midrule
+1v1 ($N=60$) & Greedy FIFO & 81.07 & 41.22 & 41.22 & 59.0 & $<0.01$ \\
+ & HC & \textbf{49.46} & 21.07 & 21.07 & \textbf{72.0} & 0.90 \\
+ & SA / GGA & 53.48 / 51.10 & 22.06 / 21.85 & 22.06 / 21.85 & 70.1 / 71.2 & 0.97 / 1.75 \\
+\midrule
+1v1 ($N=120$) & Greedy FIFO & 41.93 & 18.15 & 18.15 & 75.7 & $<0.01$ \\
+ & HC & \textbf{33.82} & 12.49 & 12.49 & \textbf{79.8} & 1.57 \\
+ & SA / GGA & 62.55 / 43.50 & 26.59 / 17.11 & 26.59 / 17.11 & 65.9 / 74.9 & 1.78 / 3.29 \\
+\midrule
+2v2 ($N=24$) & Greedy FIFO & 352.97 & 135.95 & 319.15 & 11.9 & $<0.01$ \\
+ & HC / SA & \textbf{216.80} / 219.11 & 45.52 / 39.02 & 223.43 / 244.23 & \textbf{24.6} / 24.1 & 0.52 / 0.53 \\
+ & Grouping GA & 247.60 & 43.95 & 297.22 & 20.0 & 0.73 \\
+\midrule
+2v2 ($N=60$) & Greedy FIFO & 206.94 & 71.06 & 178.38 & 25.4 & $<0.01$ \\
+ & HC / SA & 164.24 / \textbf{139.24} & 16.98 / 19.31 & 203.37 / 151.92 & 33.6 / \textbf{39.7} & 0.86 / 0.91 \\
+ & Grouping GA & 174.37 & 18.50 & 219.04 & 31.8 & 1.29 \\
+\midrule
+2v2 ($N=120$) & Greedy / SA & \textbf{128.42} / 147.65 & 36.73 / 21.09 & 105.58 / 158.26 & \textbf{42.6} / 37.5 & $<0.01$ / 1.50 \\
+\midrule
+3v3 ($N=60$) & Greedy FIFO & 182.09 & 35.01 & 191.09 & 30.0 & $<0.01$ \\
+ & HC / GGA & 221.67 / 223.47 & 12.11 / 7.90 & 326.88 / 334.56 & 23.6 / 23.4 & 0.83 / 1.12 \\
+ & SA & \textbf{147.93} & \textbf{7.28} & 185.57 & \textbf{37.6} & 0.86 \\
+\midrule
+3v3 ($N=120$) & Greedy / SA & \textbf{160.82} / 177.52 & 35.40 / \textbf{12.56} & 156.35 / 225.06 & \textbf{34.4} / 30.9 & $<0.01$ / 1.39 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../outputs/figures/fig2_exp1_cost_benchmark.png}
+\caption{Exp 1: Mean cost across algorithms, modes, and queue sizes.}
+\label{fig:exp1}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{../outputs/figures/fig3_convergence_N60.png}
+\caption{Convergence curves at $N=60$ across 1v1, 2v2, and 3v3.}
+\label{fig:conv}
+\end{figure*}
+
+At $N=120$ in 2v2/3v3, full-scan Greedy FIFO ($O(N^2)$ lookahead) achieves lower total cost ($128.42$, $160.82$) than random-start metaheuristics constrained to $15{,}000$ evaluations ($\approx 125$ swaps/player), though SA still achieves much tighter MMR gaps ($12.56$ vs.\ $35.40$ in 3v3). Wall-clock runtimes remain sub-2s for HC/SA and $\le 3.29\text{s}$ for GGA even at $N=120$.
+
+\textbf{Exp 2 --- Mode-Dependent Hyperparameters:} Fig.~\ref{fig:exp2} (plus Appendix Table~\ref{tab:exp2}) reveals distinct mode preferences at $N=60$. In GGA, raising mutation $P_m$ from $0.10$ to $0.35$ improves every mode (1v1: $56.14 \to 49.17$; 2v2: $194.68 \to 158.55$; 3v3: $232.57 \to 195.21$), while population size diverges by mode: 2v2 prefers smaller $P=30$ ($158.55$ vs.\ $162.66$), whereas 3v3 needs $P=60$ ($195.21$ vs.\ $240.36$) for richer match building blocks. In SA, $T_0=30, \alpha=0.99$ excels in 1v1 ($50.46$) and 3v3 ($139.83$), avoiding wasted high-temperature exploration.
+
+\textbf{Exp 3 --- Party Density \& Trade-offs:} Fig.~\ref{fig:exp3} shows that raising duo fraction from $0\%$ to $45\%$ increases Greedy FIFO cost in 3v3 ($176.99 \to 234.60$) as duos force rigid packing, whereas SA stays resilient ($144.43 \to 155.53$, vs.\ HC $208.60$). Across weight presets in 2v2 SA, \texttt{Skill\_First} cuts MMR gap to $15.22$ ($24.17\text{ ms}$ ping), \texttt{Network\_First} halves ping penalty to $9.13\text{ ms}$ ($22.44$ gap), \texttt{Fast\_Queue\_Wait} halves wait spread to $34.39\text{s}$, and \texttt{Balanced} achieves $18.77$ gap with $19.80\text{ ms}$ ping.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{../outputs/figures/fig4_exp2_hyperparameters.png}
+\caption{Exp 2: GA (left) and SA (right) sensitivity across modes ($N=60$).}
+\label{fig:exp2}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.90\textwidth]{../outputs/figures/fig5_exp3_party_and_tradeoffs.png}
+\caption{Exp 3: 3v3 party density impact (left) and 2v2 MMR vs.\ ping trade-off (right).}
+\label{fig:exp3}
+\end{figure*}
+
+\section{Conclusions}
+Our empirical comparison across 1v1, 2v2, and 3v3 Rocket League queues reveals three main takeaways:
+\begin{enumerate}
+\item \textbf{Mode Geometry Shapes Search Difficulty:} 
+In 1v1, simple pairwise matching yields a smooth landscape where HC and GGA match or outperform SA. 
+In 2v2 and 3v3, duo packing introduces rigid feasibility constraints that trap HC in local 
+minima while SA reliably navigates across duo/solo boundaries.
+\item \textbf{Greedy Scaling vs.\ Budget Limits:} 
+On small and medium queues ($N=24,60$), metaheuristics cut cost by $27\%\text{--}39\%$ and 
+slash MMR gaps by over $3\times$ compared to Greedy FIFO. 
+On large queues ($N=120$), full-scan Greedy leverages $O(N^2)$ lookahead effectively, 
+whereas random-start metaheuristics require larger budgets or Greedy-seeded initialization 
+to outperform it on total cost.
+\item \textbf{Limitations \& Future Work:}
+
+Our experiments assume all of our population is queue simultaneously, in
+reality players arrive asynchronously. We don't explore the reward or
+penalization or any calculation of MMR in respect to match results, which
+could be a future direction to explore, specially with repeated matches/queues.
+
+\par\smallskip
+
+Typically some ranks are not allowed to queue with other ranks, or some ranks
+are not allowed to party up. This work is focused on Rocket League
+matchmaking, which is probably one of the simplest games assuming MMR is a
+good representation of skill, there aren't too many constraints to consider
+compared to other role-based games or with bigger teams.
+
+\end{enumerate}
+\clearpage
+\onecolumn
+\begin{thebibliography}{9}
+\bibitem{trueskill} R.\ Herbrich, T.\ Minka, and T.\ Graepel, ``TrueSkill\texttrademark: A Bayesian Skill Rating System,'' in \emph{Advances in Neural Information Processing Systems (NIPS)}, 2006.
+\bibitem{optmatch} L.\ Gong, X.\ Feng, D.\ Ye, H.\ Li, R.\ Wu, J.\ Tao, C.\ Fan, and P.\ Cui, ``OptMatch: Optimized Matchmaking via Modeling the High-Order Interactions on the Arena,'' in \emph{Proc.\ ACM SIGKDD (KDD '20)}, 2020.
+\bibitem{enmatch} K.\ Wang et al., ``EnMatch: Matchmaking for Better Player Engagement via Neural Combinatorial Optimization,'' in \emph{Proc.\ AAAI Conference on Artificial Intelligence (AAAI-24)}, 2024.
+\bibitem{gga} E.\ Falkenauer, \emph{Genetic Algorithms and Grouping Problems}. John Wiley \& Sons, 1998.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section{Additional Experimental Tables}
+Tables~\ref{tab:exp2} and~\ref{tab:exp3} report detailed hyperparameter sweep and weight-preset averages at $N=60$ (5 seeds each).
+
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\caption{Experiment 2: GGA and SA hyperparameter sweeps ($N=60$, 5 seeds).}
+\label{tab:exp2}
+\begin{tabular}{@{}llllrrr@{}}
+\toprule
+\textbf{Solver} & \textbf{Param 1} & \textbf{Param 2} & \textbf{Param 3} & \textbf{1v1} & \textbf{2v2} & \textbf{3v3} \\
+\midrule
+GGA & $P=30$ & $P_c=0.7$ & $P_m=0.10$ & 56.14 & 194.68 & 272.62 \\
+GGA & $P=30$ & $P_c=0.7$ & $P_m=0.35$ & 49.17 & \textbf{158.55} & 240.36 \\
+GGA & $P=30$ & $P_c=0.9$ & $P_m=0.35$ & 49.19 & 160.93 & 245.14 \\
+GGA & $P=60$ & $P_c=0.7$ & $P_m=0.35$ & \textbf{49.06} & 162.66 & \textbf{195.21} \\
+GGA & $P=60$ & $P_c=0.9$ & $P_m=0.35$ & 50.35 & 177.26 & 197.03 \\
+\midrule
+SA & $T_0=30$ & $\alpha=0.95$ & --- & 53.39 & \textbf{135.48} & 145.82 \\
+SA & $T_0=30$ & $\alpha=0.99$ & --- & \textbf{50.46} & 136.92 & \textbf{139.83} \\
+SA & $T_0=80$ & $\alpha=0.99$ & --- & 51.37 & 136.34 & 146.03 \\
+SA & $T_0=150$ & $\alpha=0.95$ & --- & 54.87 & 151.21 & 150.70 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\caption{Experiment 3: Objective weight preset trade-offs (SA, $N=60$, 5 seeds).}
+\label{tab:exp3}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+\textbf{Mode} & \textbf{Preset} & \textbf{Gap} & \textbf{Spread} & \textbf{Ping (ms)} & \textbf{Wait Spr.} \\
+\midrule
+2v2 & Balanced & 18.77 & 142.61 & 19.80 & 77.05 \\
+2v2 & Skill\_First & \textbf{15.22} & 145.41 & 24.17 & 76.68 \\
+2v2 & Network\_First & 22.44 & 216.83 & \textbf{9.13} & 77.86 \\
+2v2 & Fast\_Queue\_Wait & 34.40 & 203.61 & 27.28 & \textbf{34.39} \\
+\midrule
+3v3 & Balanced & \textbf{5.84} & 186.95 & 22.10 & 90.47 \\
+3v3 & Skill\_First & 7.10 & \textbf{179.26} & 25.82 & 107.92 \\
+3v3 & Network\_First & 15.90 & 257.18 & \textbf{11.60} & 99.40 \\
+3v3 & Fast\_Queue\_Wait & 20.46 & 286.74 & 23.82 & \textbf{44.89} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Generative AI / LLM Usage Log}
+Per course guidelines, Table~\ref{tab:genai} records Generative AI assistance used during project execution and report drafting.
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Generative AI Usage Appendix.}
+\label{tab:genai}
+
+\begin{tabularx}{\linewidth}{@{}
+    >{\raggedright\arraybackslash}p{2.5cm}
+    >{\raggedright\arraybackslash}p{2.8cm}
+    >{\raggedright\arraybackslash}X
+    @{}}
+\toprule
+\textbf{Section} & \textbf{Tool / Link} & \textbf{Prompt Summary} \\
+\midrule
+
+Data Prep \& Solvers
+& \href{https://antigravity.google}{Antigravity}
+& Planned, long back and forward conversation about ballchasing API
+  integration and possible solvers and their pseudocode, specifically
+  with Rocket League matchmaking in context. \\
+
+\addlinespace
+
+LaTeX Help
+& \href{https://antigravity.google}{Antigravity} and
+  \href{https://chatgpt.com}{ChatGPT}
+& Format LaTeX report sections and build plots for report. \\
+
+\bottomrule
+\end{tabularx}
+\end{table}
+\end{document}
